@@ -1,0 +1,47 @@
+\providecommand{\iquest}[1]{¿#1}
+\section{Contexto del sistema}
+
+\subsection{L\'imite del sistema y contexto propuesto}
+El l\'imite del Sistema de Gesti\'on para Restaurante con IA (SGR-IA) se ubica en la interfaz entre la operaci\'on de sala, cocina, caja e inventario de Anaranjoa-UX y las personas que interact\'uan con ella. La figura~\ref{fig:contexto} presenta las entidades externas y los flujos de informaci\'on identificados a partir del dominio del negocio. Este contexto es una \emph{propuesta de trabajo}: debe confirmarse, corregirse o ampliarse con el responsable de la organizaci\'on en la primera sesi\'on. No se presenta como hallazgo validado ni se apoya en transcripciones de otras organizaciones.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figuras/contexto.png}
+\caption{Contexto propuesto del SGR-IA y entidades externas.}
+\label{fig:contexto}
+\end{figure}
+
+La norma ISO/IEC/IEEE 29148:2018 requiere identificar a las partes interesadas y definir el l\'imite del sistema antes de especificar requisitos \cite{iso29148}. En coherencia con ese requerimiento, el diagrama distingue las entidades que interact\'uan con el sistema de los sistemas externos que quedan fuera de alcance, como la facturaci\'on electr\'onica.
+
+\subsection{Ocho perspectivas de an\'alisis del contexto}
+La tabla~\ref{tab:perspectivas} organiza el an\'alisis en ocho perspectivas. Cada fila formula una pregunta verificable y registra su estado actual. La etiqueta \emph{Por validar} significa que todav\'ia no existe evidencia original de Anaranjoa-UX en el repositorio; por tanto, no se afirma ning\'un dato medido de la organizaci\'on.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{|p{2.5cm}|X|p{2.1cm}|}
+\hline
+\thdr{Perspectiva} & \thdr{Pregunta que debe responder la elicitaci\'on} & \thdr{Estado}\\
+\hline
+Objetivos de negocio & \iquest{Qu\'e problemas operativos desea resolver el responsable y c\'omo se medir\'a el \'exito?} & Por validar\\
+\hline
+Usuarios y roles & \iquest{Qui\'enes intervienen en pedido, cocina, caja e inventario y con qu\'e autoridad deciden?} & Por validar\\
+\hline
+Tareas y flujos & \iquest{C\'omo se registr\'o, transit\'o y cerr\'o un pedido real en un turno de mayor demanda?} & Por validar\\
+\hline
+Informaci\'on y datos & \iquest{Qu\'e datos se anotan hoy, en qu\'e soporte y qui\'en los corrige cuando hay error?} & Por validar\\
+\hline
+Funciones del sistema & \iquest{Qu\'e acciones debe realizar el sistema y cu\'ales permanecen fuera del l\'imite?} & Propuesta en \S~1\\
+\hline
+Comportamiento y estados & \iquest{Qu\'e estados tiene un pedido y qu\'e eventos autorizan cada cambio de estado?} & Por validar\\
+\hline
+Calidad y atributos & \iquest{Qu\'e niveles de tiempo, exactitud, disponibilidad y privacidad son cr\'iticos?} & Metas en \S~1\\
+\hline
+Restricciones e interfaces & \iquest{Qu\'e conectividad, horarios, normas y sistemas externos limitan la soluci\'on?} & Parcial en \S~1\\
+\hline
+\end{tabularx}
+\caption{Ocho perspectivas de an\'alisis del contexto.}
+\label{tab:perspectivas}
+\end{table}
+
+La tabla ser\'a revisada en la sesi\'on S5 con el responsable de la organizaci\'on. Hasta entonces, las celdas \emph{Por validar} no deben interpretarse como hallazgos de campo.
