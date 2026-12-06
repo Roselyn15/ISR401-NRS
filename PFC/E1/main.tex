@@ -27,6 +27,24 @@
 
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \newcommand{\thdr}[1]{\cellcolor{uteqgreen}\textcolor{white}{\textbf{#1}}}
+\newcommand{\inputpendiente}[2]{%
+    \IfFileExists{#1.tex}{%
+        \input{#1}%
+    }{%
+        \begin{tcolorbox}[
+            colback=yellow!5,
+            colframe=orange!70!black,
+            boxrule=0.7pt,
+            arc=1mm,
+            title={\textbf{Contenido pendiente de integrar}}
+        ]
+        \textbf{#2}. El archivo fuente \texttt{\detokenize{#1.tex}} no est\'a
+        incluido en la versi\'on actual del repositorio. No se incorpora contenido
+        sustitutivo para evitar presentar informaci\'on no revisada o evidencia
+        no verificada.
+        \end{tcolorbox}%
+    }%
+}
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -82,7 +100,7 @@
         & Naranjo Alfonzo Anthony Alexander (Elicitaci\'on y modelado)\\
         & S\'anchez Centeno Roselyn Andreina (An\'alisis y calidad documental)\\
         \hline
-        Repositorio & \url{https://github.com/Roselyn15/ISR-401-NRS} (Paralelo B)\\
+        Repositorio & \url{https://github.com/Roselyn15/ISR401-NRS} (Paralelo B)\\
         \hline
     \end{tabularx}
 
@@ -107,7 +125,7 @@
 % ==============================================================================
 \input{secciones/02_partes_interesadas}
 \input{secciones/03_contexto}
-\input{secciones/03_plan_elicitacion}
+\inputpendiente{secciones/03_plan_elicitacion}{Plan de elicitaci\'on}
 \input{secciones/04_gestion_proyecto}
 
 % ==============================================================================
@@ -116,9 +134,9 @@
 
 \newpage
 \appendix
-\input{instrumentos/guion_entrevista}
-\input{instrumentos/cuestionario}
-\input{instrumentos/guia_observacion_taller}
+\inputpendiente{instrumentos/guion_entrevista}{Guion de entrevista}
+\inputpendiente{instrumentos/cuestionario}{Cuestionario}
+\inputpendiente{instrumentos/guia_observacion_taller}{Gu\'ia de observaci\'on y taller}
 \newpage
 \printbibliography[title={Referencias}]
 
