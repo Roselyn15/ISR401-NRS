@@ -1,33 +1,35 @@
 # Manifiesto de evidencias privadas — TA-PFC-E1
 
-Estado al 20 de noviembre de 2026: **no se ha publicado ninguna evidencia privada
-en este repositorio**. No hay audios, transcripciones, actas, consentimientos
-firmados, cédulas, teléfonos ni correos personales de participantes.
+Estado documental revisado el 5 de diciembre de 2026: **no se ha publicado
+ninguna evidencia privada en este repositorio**. No hay audios, transcripciones,
+actas, consentimientos firmados, cédulas, teléfonos ni correos personales de
+participantes. La revisión del repositorio público no permite autenticar los
+archivos privados descritos en versiones anteriores de este manifiesto.
 
 ## Política de custodia
 
 - Las grabaciones, transcripciones originales, consentimientos firmados y actas
   se guardan en almacenamiento institucional privado de la UTEQ (cuenta
   `@uteq.edu.ec`) compartido únicamente con el docente de la asignatura.
-- En el repositorio público solo se registra este manifiesto. Cada evidencia
-  privada se identifica con nombre de archivo, fecha, duración y huella SHA-256.
-  El archivo mismo **nunca** se sube al repositorio.
+- En el repositorio público solo se registra este manifiesto. Una evidencia
+  privada solo puede considerarse registrada cuando consten su nombre exacto,
+  fecha del evento, duración cuando corresponda, huella SHA-256 y responsable
+  de custodia. El archivo mismo **nunca** se sube al repositorio.
 - Los nombres reales se sustituyen por códigos de rol (`AD-01`, `GO-01`,
   `COC-01`, `MES-01`, `CAJ-01`, `INV-01`, `DEL-01`, `CLI-01`, `PRO-01`). Las
-  transcripciones corregidas usan además los códigos `ENTR-01` a `ENTR-04`.
+  archivos reportados usan además los códigos `ENTR-01` a `ENTR-04`.
   Las citas textuales solo se usan si el consentimiento lo autoriza
   expresamente; en este informe todas las respuestas se parafrasean.
 
 ## Procedencia de `ENTR-01` a `ENTR-04`
 
-Las cuatro transcripciones corregidas son evidencia de campo obtenida por los
-integrantes del equipo en el Restaurante Anaranjoa-UX, con consentimiento
-informado previo y usando únicamente códigos de participante. No provienen de
-otra organización ni son ejemplos simulados. Las versiones antiguas o simuladas
-que circularon como material de apoyo quedan excluidas y solo se mencionan en
-la sección «Instrumento usado y material excluido» para documentar por qué no
-se contabilizan. La fecha de cada sesión y la duración real de las grabaciones
-no constan en las transcripciones y permanecen como `PENDIENTE`.
+Versiones anteriores del manifiesto reportaron cuatro archivos identificados
+como `ENTR-01` a `ENTR-04`. Su procedencia, la fecha de cada sesión, la duración
+real y la obtención previa del consentimiento no pueden verificarse desde el
+repositorio público. Por ello se conservan únicamente como antecedentes
+documentales pendientes de comprobación y no se usan como evidencia de campo
+validada. Las versiones antiguas o simuladas que circularon como material de
+apoyo continúan excluidas.
 
 ## Registro de evidencias privadas
 
@@ -40,23 +42,19 @@ no constan en las transcripciones y permanecen como `PENDIENTE`.
 | EV-05 | `ENTR-03.pdf` | 2026-11-20 (emisión del PDF; sesión PENDIENTE) | PENDIENTE | `E6E422851F6CF673B6DAB7E565BF447979B36E0ACDCE21B04A2782102DE00FCA` | No (carpeta privada `@uteq.edu.ec`) |
 | EV-06 | `ENTR-04.pdf` | 2026-11-20 (emisión del PDF; sesión PENDIENTE) | PENDIENTE | `7FDF056E82C02C3E3584ABC48650C68A24F785E33A34F86F5A6998FCB190831B` | No (carpeta privada `@uteq.edu.ec`) |
 
-EV-01 y EV-02 siguen **pendientes de obtención**. No se inventa fecha,
-duración ni huella: hacerlo constituiría evidencia de campo fabricada. En EV-03
-a EV-06 la fecha consignada es la de emisión del archivo, no la de la sesión;
-las transcripciones no registran la fecha de la entrevista ni la duración real
-del audio, por lo que esos dos campos permanecen como `PENDIENTE`.
+EV-01 y EV-02 siguen **pendientes de obtención**. No se inventa fecha, duración
+ni huella: hacerlo constituiría evidencia de campo fabricada. En EV-03 a EV-06,
+la fecha consignada es la fecha reportada de emisión del archivo, no la de la
+sesión. Las huellas se conservan como datos históricos por comprobar; una huella
+por sí sola no demuestra procedencia, consentimiento ni fecha del evento.
 
 ## Coincidencia entre `002.pdf` y `ENTR-02`
 
-Ambos archivos corresponden a la misma participante: ayudante de cocina con dos
-años en el restaurante, 25 platos en día normal y 35 en día de mayor movimiento,
-registro en cuaderno y consentimiento afirmativo. `002.pdf` la identifica como
-`NT-002` y `ENTR-02.pdf` como `ENTR-02`. Se contabiliza **una sola participante**, identificada en el informe como
-`ENTR-02`. El archivo `002.pdf` no se usa como fuente de hallazgos ni se registra
-como fila de evidencia: solo se documenta la coincidencia para evitar duplicar a
-la participante. La participante `ENTR-02` no
-autorizó citas textuales ni el depósito de sus datos en un repositorio abierto;
-por eso el informe usa solo paráfrasis y no publica las transcripciones.
+Una versión anterior del manifiesto indicó que `002.pdf` y `ENTR-02.pdf`
+correspondían a la misma participante. Esa coincidencia y las condiciones de
+consentimiento no pueden comprobarse con los archivos versionados. Hasta que el
+equipo coteje los originales privados, ninguno de los dos documentos se usa
+como fuente de hallazgos ni se contabiliza como sesión validada.
 
 ## Modelos incluidos
 
@@ -75,12 +73,12 @@ tal cual. Solo se reutilizó su estructura, ya adaptada a este proyecto.
 
 ## Instrumento usado y material excluido
 
-El documento `instrumentos/guia_entrevista_restaurante1_corregida.pdf` (6
-páginas, SHA-256 `EB02F8915CAFBB4BB53F963967AFD8A46E0F020D361B493530A27D712B8380EC`)
-es la **guía efectivamente usada**: sus 45 preguntas coinciden con las
-transcripciones corregidas. Se sube en blanco, sin nombres ni datos de
-participantes, y se reproduce como instrumento `INS-ENT-01` en
-`instrumentos/guion_entrevista.tex`.
+Una versión anterior del manifiesto reportó el documento
+`instrumentos/guia_entrevista_restaurante1_corregida.pdf` (6 páginas, SHA-256
+`EB02F8915CAFBB4BB53F963967AFD8A46E0F020D361B493530A27D712B8380EC`) como guía
+utilizada. Ni ese PDF ni `instrumentos/guion_entrevista.tex` están presentes en
+el árbol versionado revisado, por lo que su uso y su relación con los registros
+`ENTR-01` a `ENTR-04` permanecen pendientes de comprobación.
 
 Los archivos `003.pdf`, `004.pdf` y `005.pdf` son versiones de esa guía con
 respuestas redactadas; sus propios encabezados advierten que son ejemplos
