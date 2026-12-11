@@ -1,91 +1,180 @@
 # Manifiesto de evidencias privadas — TA-PFC-E1
 
-Estado al 20 de noviembre de 2026: **no se ha publicado ninguna evidencia privada
-en este repositorio**. No hay audios, transcripciones, actas, consentimientos
-firmados, cédulas, teléfonos ni correos personales de participantes.
+Yo, Jeanpierre Robinson, custodio las evidencias de campo de esta entrega. Los
+audios, videos, transcripciones, consentimientos y la carta están en mi carpeta
+institucional `@uteq.edu.ec`. En el repositorio público no subo ningún archivo:
+solo registro el nombre, la fecha de la sesión, la duración cuando aplica y la
+huella SHA-256, para que el docente pueda cotejar cada archivo sin que se
+publiquen nombres, cédulas, teléfonos ni firmas.
 
-## Política de custodia
+## Cómo custodio las evidencias
 
-- Las grabaciones, transcripciones originales, consentimientos firmados y actas
-  se guardan en almacenamiento institucional privado de la UTEQ (cuenta
-  `@uteq.edu.ec`) compartido únicamente con el docente de la asignatura.
-- En el repositorio público solo se registra este manifiesto. Cada evidencia
-  privada se identifica con nombre de archivo, fecha, duración y huella SHA-256.
-  El archivo mismo **nunca** se sube al repositorio.
-- Los nombres reales se sustituyen por códigos de rol (`AD-01`, `GO-01`,
-  `COC-01`, `MES-01`, `CAJ-01`, `INV-01`, `DEL-01`, `CLI-01`, `PRO-01`). Las
-  transcripciones corregidas usan además los códigos `ENTR-01` a `ENTR-04`.
-  Las citas textuales solo se usan si el consentimiento lo autoriza
-  expresamente; en este informe todas las respuestas se parafrasean.
+- Los originales viven en `@uteq.edu.ec`, compartido con el docente de la
+  asignatura.
+- En el repositorio solo queda este manifiesto; el archivo original nunca se
+  publica.
+- Uso códigos de rol (`ENTR-01` a `ENTR-04`, `AD-01`, `COC-01`, `CAJ-01`, …) en
+  lugar de nombres. Las citas textuales solo van si el consentimiento lo
+  autoriza; en el informe todo va parafraseado.
+- Las duraciones y las huellas las saqué de los archivos con `Get-FileHash`. No
+  las escribí de memoria.
 
-## Procedencia de `ENTR-01` a `ENTR-04`
+## Fechas reales de las entrevistas
 
-Las cuatro transcripciones corregidas son evidencia de campo obtenida por los
-integrantes del equipo en el Restaurante Anaranjoa-UX, con consentimiento
-informado previo y usando únicamente códigos de participante. No provienen de
-otra organización ni son ejemplos simulados. Las versiones antiguas o simuladas
-que circularon como material de apoyo quedan excluidas y solo se mencionan en
-la sección «Instrumento usado y material excluido» para documentar por qué no
-se contabilizan. La fecha de cada sesión y la duración real de las grabaciones
-no constan en las transcripciones y permanecen como `PENDIENTE`.
+La fecha de cada sesión sale del archivo original, no de lo que decía el
+informe. Dos entrevistas se hicieron por Teams y la grabación original de Teams
+sigue en mi OneDrive con la fecha y la hora en el nombre; esa es la referencia
+que uso.
 
-## Registro de evidencias privadas
+| Entrevista | Rol | Fecha y hora de la sesión | Cómo lo verifiqué |
+|---|---|---|---|
+| ENTR-01 | Administradora | 2026-11-18 | video y audio guardados con `20261118` |
+| ENTR-02 | Cocinera | 2026-11-18, 23:18 | grabación de Teams `…-20261118_231804-…mp4`, con la misma huella que el video |
+| ENTR-03 | Auxiliar de cocina | 2026-11-21, 14:46 | grabación de Teams `…-20261121_144654-…mp4`, con la misma huella que el video |
+| ENTR-04 | Cajera | 2026-11-20 | video y audio guardados con `20261120` |
 
-| ID | Nombre de archivo | Fecha | Duración | SHA-256 | Publicada en repo |
-|---|---|---|---|---|---|
-| EV-01 | `carta_aceptacion_anaranjoaUX_firmada.pdf` | PENDIENTE | — | PENDIENTE | No (carpeta privada `@uteq.edu.ec`) |
-| EV-02 | `registro_primer_contacto_20261119.md` | PENDIENTE | — | PENDIENTE | No (carpeta privada `@uteq.edu.ec`) |
-| EV-03 | `ENTR-01.pdf` | 2026-11-20 (emisión del PDF; sesión PENDIENTE) | PENDIENTE | `EE80DF0737D5A12622D584B095076FA3B00A5AA2CC50EDFF68D37C97A142CA11` | No (carpeta privada `@uteq.edu.ec`) |
-| EV-04 | `ENTR-02.pdf` | 2026-11-20 (emisión del PDF; sesión PENDIENTE) | PENDIENTE | `5C057ECC56CD6E4EA8DB58FF25A74E0DD868F7B1C404D394D483FC61D2BEC30E` | No (carpeta privada `@uteq.edu.ec`) |
-| EV-05 | `ENTR-03.pdf` | 2026-11-20 (emisión del PDF; sesión PENDIENTE) | PENDIENTE | `E6E422851F6CF673B6DAB7E565BF447979B36E0ACDCE21B04A2782102DE00FCA` | No (carpeta privada `@uteq.edu.ec`) |
-| EV-06 | `ENTR-04.pdf` | 2026-11-20 (emisión del PDF; sesión PENDIENTE) | PENDIENTE | `7FDF056E82C02C3E3584ABC48650C68A24F785E33A34F86F5A6998FCB190831B` | No (carpeta privada `@uteq.edu.ec`) |
+Dos aclaraciones para que no haya confusión con los nombres de archivo:
 
-EV-01 y EV-02 siguen **pendientes de obtención**. No se inventa fecha,
-duración ni huella: hacerlo constituiría evidencia de campo fabricada. En EV-03
-a EV-06 la fecha consignada es la de emisión del archivo, no la de la sesión;
-las transcripciones no registran la fecha de la entrevista ni la duración real
-del audio, por lo que esos dos campos permanecen como `PENDIENTE`.
+- **ENTR-02.** El video, el audio y el consentimiento tienen `20261119` o
+  `2026-11-19` en el nombre porque así se guardaron. La sesión que amparan es la
+  del **18/11 a las 23:18**, que es la de la grabación original de Teams. La
+  huella SHA-256 es la que identifica el archivo aunque el nombre diga otra
+  fecha.
+- **ENTR-03.** El PDF `ENTR-03.pdf` tiene fecha de guardado del 20/11 a las
+  22:48, anterior a la sesión. Esa es la fecha del archivo, no la de la
+  entrevista: la sesión fue el **21/11 a las 14:46**, como muestra la grabación
+  original de Teams.
 
-## Coincidencia entre `002.pdf` y `ENTR-02`
+## Carta y primer contacto
 
-Ambos archivos corresponden a la misma participante: ayudante de cocina con dos
-años en el restaurante, 25 platos en día normal y 35 en día de mayor movimiento,
-registro en cuaderno y consentimiento afirmativo. `002.pdf` la identifica como
-`NT-002` y `ENTR-02.pdf` como `ENTR-02`. Se contabiliza **una sola participante**, identificada en el informe como
-`ENTR-02`. El archivo `002.pdf` no se usa como fuente de hallazgos ni se registra
-como fila de evidencia: solo se documenta la coincidencia para evitar duplicar a
-la participante. La participante `ENTR-02` no
-autorizó citas textuales ni el depósito de sus datos en un repositorio abierto;
-por eso el informe usa solo paráfrasis y no publica las transcripciones.
+| ID | Archivo | Fecha | Duración | SHA-256 |
+|---|---|---|---|---|
+| EV-01 | `carta_aceptacion_balcon_firmada.pdf` | 2026-11-18 (fecha impresa en la carta) | — | `F3F6799360A066155582692C3CBA546BF5DA800AA9DD0E5F32698ABE5932DD0B` |
+| EV-02 | `registro_primer_contacto_20261118.pdf` | 2026-11-18, 1:20 pm | — | `D2EEDD2E82547941BF68A29AB70A75258F9AC997663A65A7D571F7F989216E94` |
 
-## Modelos incluidos
+La carta me llegó como copia digital el 21/11 y tiene fecha impresa del 18/11.
+Contiene nombre, firma y cargo, así que no la publico. El registro del primer
+contacto lo diligencié el 21/11 con la información del contacto del 18/11 a la
+1:20 pm, atendido por la administradora (`AD-01`); no es un acta hecha en el
+momento y así queda anotado.
 
-- `MODELO_CARTA_ACEPTACION.md` — plantilla sin firmar; no es evidencia.
-- `MODELO_CONSENTIMIENTO_INFORMADO_SGR1.tex` y su PDF — modelo adaptado de
-  `Consentimiento_Informado_SGR1.pdf` a Anaranjoa-UX y a este repositorio;
-  conserva la estructura de ocho secciones pero está **sin firmar**, por lo que
-  no es evidencia.
-- `MODELO_CONSENTIMIENTO_INFORMADO.md` — resumen en texto de la misma plantilla.
-- `REGISTRO_CONTACTO.md` — registro en blanco para diligenciar con el primer
-  contacto real.
+## Transcripciones
 
-Nota: el PDF original `Consentimiento_Informado_SGR1.pdf` menciona
-«El Balcón Restaurant» y el repositorio `SGR_SPA2627_IR`; por eso no se sube
-tal cual. Solo se reutilizó su estructura, ya adaptada a este proyecto.
+| ID | Archivo | Sesión | Duración | SHA-256 |
+|---|---|---|---|---|
+| EV-03 | `ENTR-01.pdf` | 2026-11-18 | 00:21:26 | `EE80DF0737D5A12622D584B095076FA3B00A5AA2CC50EDFF68D37C97A142CA11` |
+| EV-04 | `ENTR-02.pdf` | 2026-11-18 | 00:17:23 | `5C057ECC56CD6E4EA8DB58FF25A74E0DD868F7B1C404D394D483FC61D2BEC30E` |
+| EV-05 | `ENTR-03.pdf` | 2026-11-21 | 00:19:28 | `E6E422851F6CF673B6DAB7E565BF447979B36E0ACDCE21B04A2782102DE00FCA` |
+| EV-06 | `ENTR-04.pdf` | 2026-11-20 | 00:14:43 | `7FDF056E82C02C3E3584ABC48650C68A24F785E33A34F86F5A6998FCB190831B` |
 
-## Instrumento usado y material excluido
+La duración de cada transcripción es la del video de esa misma entrevista,
+porque la use como referencia de la sesión.
 
-El documento `instrumentos/guia_entrevista_restaurante1_corregida.pdf` (6
-páginas, SHA-256 `EB02F8915CAFBB4BB53F963967AFD8A46E0F020D361B493530A27D712B8380EC`)
-es la **guía efectivamente usada**: sus 45 preguntas coinciden con las
-transcripciones corregidas. Se sube en blanco, sin nombres ni datos de
-participantes, y se reproduce como instrumento `INS-ENT-01` en
+### Adendums de consentimiento
+
+| ID | Archivo | Emisión | SHA-256 |
+|---|---|---|---|
+| EV-07 | `ENTR-03_CONSENTIMIENTO_ADENDUM.txt` | 2026-11-21 | `F3CA30A8C3325376F184DDE978D6AF72ACA446006220C8F2FC5FA26BF334401E` |
+| EV-08 | `ENTR-01_CODIGO_ADENDUM.txt` | 2026-11-21 | `B3B17484F70688C21B16519C30A4FA5E6D14722A316896750AE5D5841F7BC033` |
+| EV-09 | `ENTR-04_CODIGO_ADENDUM.txt` | 2026-11-21 | `CB3BA4227826F35AC038BD5CC76D8259975F8B84C249B68437AD2BFB7F5E4AFD` |
+
+Estos tres archivos documentan ítems que la herramienta de transcripción no
+incluyó en el PDF original. En `ENTR-03` se conservan las respuestas tal como
+me las dieron: `Sí` a identificación con el código, participación, grabación de
+audio y video, y uso anonimizado; `No` a fotografías del entorno y a citas
+textuales. El ítem de depósito en repositorio abierto quedó sin responder y no
+lo completo con un `Sí` supuesto. Los PDF originales de `ENTR-01`, `ENTR-03` y
+`ENTR-04` no se modificaron.
+
+## Grabaciones de las entrevistas
+
+| ID | Archivo | Sesión | Duración | SHA-256 |
+|---|---|---|---|---|
+| EV-10 | `ENTR-01_20261118_entrevista.mp4` | 2026-11-18 | 00:21:26 | `A2FD7DB3C5D70E8B813AF5467FC7284CDF03F45B207A54CE28B93182B1F0BC84` |
+| EV-11 | `ENTR-02_20261119_entrevista.mp4` | 2026-11-18 | 00:17:23 | `4D1FF87FE2BD9112DE725765084B8BE099ED7BE42CFBCE39008377D86C53670C` |
+| EV-12 | `ENTR-03_20261121_entrevista.mp4` | 2026-11-21 | 00:19:28 | `03713F4334838FFCAD17ABC97F7B6979F10C37E8C7310A25499396C21D4C7535` |
+| EV-13 | `ENTR-04_20261120_entrevista.mp4` | 2026-11-20 | 00:14:43 | `3CECA83A028BD6A3EF4BFB3D7E88326FB04A5251010B9ED4AA4C017B476E26D2` |
+
+`ENTR-02` y `ENTR-03` las hice por Teams con mi cuenta. Por eso la grabación
+original aparece en OneDrive como «Reunión con JEANPIERRE ROBINSON ESPINOZA»:
+ese es el nombre de la reunión, no el de la persona entrevistada. Los videos
+`EV-11` y `EV-12` son byte a byte iguales a esas dos grabaciones originales de
+Teams, y lo comprobé con SHA-256:
+
+| Grabación original de Teams | SHA-256 |
+|---|---|
+| `Reunión con JEANPIERRE ROBINSON ESPINOZA-20261118_231804-…mp4` | `4D1FF87FE2BD9112DE725765084B8BE099ED7BE42CFBCE39008377D86C53670C` |
+| `Reunión con JEANPIERRE ROBINSON ESPINOZA-20261121_144654-…mp4` | `03713F4334838FFCAD17ABC97F7B6979F10C37E8C7310A25499396C21D4C7535` |
+
+`ENTR-01` y `ENTR-04` no salieron de Teams; las grabé de otra forma y por eso no
+aparecen en esa carpeta.
+
+## Consentimientos informados firmados
+
+Los cuatro originales firmados me llegaron como fotografías el 21/11 y están en
+`@uteq.edu.ec`. Los nombre con el formato `AAAA-MM-DD_Rol_Codigo_Consentimiento`,
+sin nombres personales. La fecha manuscrita no se lee bien en la copia digital,
+así que no afirmo que el consentimiento haya sido antes de la sesión; lo que sí
+hago es no publicar las fotos, porque traen cédulas y firmas.
+
+| ID | Archivo | Sesión que ampara | SHA-256 |
+|---|---|---|---|
+| EV-14 | `2026-11-18_Administradora_ENTR-01_Consentimiento.jpeg` | 2026-11-18 | `6CE0B4FA73E1BA6788ACEC3742E76C695EB4687F6CFB7126D310102C7C96F92C` |
+| EV-15 | `2026-11-19_Cocinera_ENTR-02_Consentimiento.jpeg` | 2026-11-18 | `AF9917E26754A8A87638650CD7E50AE28DFAFBA82633ECB47BAED726F0A4AAFA` |
+| EV-16 | `2026-11-21_AuxiliarDeCocina_ENTR-03_Consentimiento.jpeg` | 2026-11-21 | `63A902666819D166E2B907AA9F3FD7B19F94CAB7C4006565AE7AC1A7A85D314E` |
+| EV-17 | `2026-11-20_Cajera_ENTR-04_Consentimiento.jpeg` | 2026-11-20 | `6CEC5CBBBBE4D3448674716F12DE3C36E864FC1E8AE5C1E19CB26B99662D2011` |
+
+`EV-15` conserva `2026-11-19` en el nombre, pero ampara la sesión del 18/11.
+
+## Audios de las entrevistas
+
+Los audios me llegaron el 21/11 en el ZIP `audio.p.zip` y los extraje a
+`@uteq.edu.ec`. Los nombres originales del ZIP eran `ENTRE-01.mp3` y
+`ENTRE-04.mp3`; los pasé a `ENTR-01` y `ENTR-04` para usar el mismo código que
+las entrevistas. El contenido y las huellas no cambiaron. Las duraciones son las
+del archivo y difieren un poco de las del video.
+
+| ID | Archivo | Sesión | Duración | SHA-256 |
+|---|---|---|---|---|
+| EV-18 | `ENTR-01_audio_20261118.mp3` | 2026-11-18 | 00:21:59 | `069988E6B4213D7D4D00BA920EF550EFA931A4A018E7D9E289D6305AB684F795` |
+| EV-19 | `ENTR-02_audio_20261119.mp3` | 2026-11-18 | 00:16:49 | `A269CBE1FEEFA5BC6C57023FDD7D2DF534262D1498C9059AFFC0301C1F2C8BEA` |
+| EV-20 | `ENTR-03_audio_20261121.mp3` | 2026-11-21 | 00:18:51 | `B236CA0E449195F4C36D364258C7C27859D9B99A0AA3CC0C11A5A1E8A8228084` |
+| EV-21 | `ENTR-04_audio_20261120.mp3` | 2026-11-20 | 00:15:05 | `09BD385A81E3EA0F21A2387A3516A5ACCC071EF2A714CA1D6307968EBBDA5261` |
+
+`EV-19` conserva `20261119` en el nombre, pero es el audio de la sesión del
+18/11 a las 23:18.
+
+## La misma participante en `002.pdf` y `ENTR-02`
+
+`002.pdf` y `ENTR-02.pdf` son la misma cocinera: dos años en el restaurante, 25
+platos en un día normal y 35 en uno de mayor movimiento, registro en cuaderno y
+consentimiento afirmativo. `002.pdf` la llama `NT-002` y `ENTR-02.pdf` la llama
+`ENTR-02`. La cuento una sola vez, como `ENTR-02`. No uso `002.pdf` como fuente
+de hallazgos ni lo registro como evidencia aparte. La participante no autorizó
+citas textuales ni depósito en repositorio abierto, por eso no publico su
+transcripción.
+
+## Instrumento que usé y material que no usé
+
+La guía que apliqué fue `guia_entrevista_restaurante1_corregida.pdf` (6 páginas,
+45 preguntas, SHA-256
+`EB02F8915CAFBB4BB53F963967AFD8A46E0F020D361B493530A27D712B8380EC`). Sus
+preguntas coinciden con las transcripciones. Se entrega en blanco, sin nombres
+ni datos de participantes, y se reproduce como `INS-ENT-01` en
 `instrumentos/guion_entrevista.tex`.
 
-Los archivos `003.pdf`, `004.pdf` y `005.pdf` son versiones de esa guía con
-respuestas redactadas; sus propios encabezados advierten que son ejemplos
-simulados y que no deben incluirse como resultado de una entrevista. Se usaron
-solo como apoyo para redactar el guion. `ENTR-03 (2).pdf` del ZIP `files.zip`
-es la versión antigua y simulada de `ENTR-03`; se prefiere `ENTR-03.pdf` del ZIP
-`files (1).zip`. `001.pdf` menciona otro establecimiento («La Caballera de la
-Nena», código `EBR03`) y no se atribuye a la organización de este proyecto.
+No usé como evidencia los archivos `003.pdf`, `004.pdf` y `005.pdf`: son
+versiones de la guía con respuestas de ejemplo. Tampoco usé `ENTR-03 (2).pdf`,
+que es una versión antigua de `ENTR-03`, ni `001.pdf`, que describe otro
+establecimiento («La Caballera de la Nena», código `EBR03`). No los cuento como
+entrevistas de El Balcón.
+
+## Modelos incluidos en el repositorio
+
+- `MODELO_CARTA_ACEPTACION.md` — plantilla sin firmar; no es evidencia.
+- `MODELO_CONSENTIMIENTO_INFORMADO_SGR1.tex` y su PDF — modelo adaptado a este
+  proyecto; está sin firmar, así que tampoco es evidencia.
+- `MODELO_CONSENTIMIENTO_INFORMADO.md` — resumen en texto de la misma plantilla.
+- `REGISTRO_CONTACTO.md` — registro del primer contacto real; el campo
+  `Acuerdos` remite al registro privado `EV-02` y no publica nombres ni datos de
+  contacto.

@@ -1,7 +1,7 @@
 # MODELO de carta de aceptación — NO FIRMADA
 
 > **Aviso:** este archivo es una plantilla. **No es evidencia.** La carta real,
-> firmada por el responsable de Anaranjoa-UX, se guarda en la carpeta privada
+> firmada por el responsable de El Balcón, se guarda en la carpeta privada
 > `@uteq.edu.ec` y solo se registra su nombre, fecha, duración y SHA-256 en
 > `MANIFIESTO.md`.
 
@@ -15,7 +15,7 @@ Facultad de Ciencias de la Computación
 Carrera de Ingeniería de Software
 
 Yo, [nombre real del responsable], con cargo de [cargo real], en representación
-de Restaurante Anaranjoa-UX, ubicado en Quevedo, Los Ríos, **acepto** participar
+de Restaurante El Balcón, ubicado en Quevedo, Los Ríos, **acepto** participar
 como organización cliente del Proyecto Fin de Curso de la asignatura Ingeniería
 de Requerimientos (ISR-401), código TA-PFC-E1, período SPA 2026–2027.
 
@@ -37,7 +37,7 @@ Atentamente,
 
 __________________________________
 [Nombre real del responsable]
-[Cargo real] — Restaurante Anaranjoa-UX
+[Cargo real] — Restaurante El Balcón
 
 **Datos a completar en el manifiesto (fuera de este archivo):**
 fecha real de firma, nombre real del archivo escaneado y huella SHA-256.

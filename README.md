@@ -1,14 +1,14 @@
 # Repositorio ISR-401 — TA-PFC-E1
 
 Proyecto Fin de Curso: **Sistema de Gestión para Restaurante con Módulo de
-Inteligencia Artificial**, organización cliente: Restaurante Anaranjoa-UX
+Inteligencia Artificial**, organización cliente: Restaurante El Balcón
 (Quevedo, Los Ríos).
 
 **Nombre del repositorio (norma 7.1):** `ISR-401-NRS`, público en GitHub.
 Corresponde al Paralelo B; la sigla `NRS` identifica al equipo por las iniciales
 de los apellidos Naranjo, Robinson y Sánchez.
 
-**URL del repositorio:** https://github.com/Roselyn15/ISR-401-NRS
+**URL del repositorio:** https://github.com/Roselyn15/ISR401-NRS
 
 ## Integrantes y roles
 
@@ -72,5 +72,6 @@ pdflatex -interaction=nonstopmode main.tex
   deben coincidir exactamente con el archivo real subido.
 - No publicar datos personales, grabaciones, actas ni consentimientos firmados.
   Las evidencias privadas se registran solo en `evidencias/MANIFIESTO.md`.
-- El historial debe mostrar trabajo sustantivo en al menos tres días distintos
-  (19, 20 y 21 de noviembre de 2026).
+- Cada integrante sube su propia parte desde su cuenta, con mensajes de commit
+  en español que describan el cambio (por ejemplo, «Agrega consentimiento de
+  ENTR-01»).
