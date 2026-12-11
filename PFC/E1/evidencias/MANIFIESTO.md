@@ -213,6 +213,6 @@ entrevistas de El Balcón.
 - `MODELO_CONSENTIMIENTO_INFORMADO_SGR1.tex` y su PDF — modelo adaptado a este
   proyecto; está sin firmar, así que tampoco es evidencia.
 - `MODELO_CONSENTIMIENTO_INFORMADO.md` — resumen en texto de la misma plantilla.
-- `REGISTRO_CONTACTO.md` — registro del primer contacto. Debe quedar
-  diligenciado con la información de `EV-02` (18/11, 1:20 pm, `AD-01`), sin
-  nombres ni datos de contacto; hoy sigue en blanco.
+- `REGISTRO_CONTACTO.md` — registro del primer contacto, diligenciado el
+  21/11/2026 con la información de `EV-02` (18/11, 1:20 pm, `AD-01`). No
+  publica nombres ni datos de contacto.
