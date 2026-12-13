@@ -1,47 +1,70 @@
-\providecommand{\iquest}[1]{¿#1}
 \section{Contexto del sistema}
+\label{sec:contexto}
 
 \subsection{L\'imite del sistema y contexto propuesto}
-El l\'imite del Sistema de Gesti\'on para Restaurante con IA (SGR-IA) se ubica en la interfaz entre la operaci\'on de sala, cocina, caja e inventario de El Balc\'on y las personas que interact\'uan con ella. La figura~\ref{fig:contexto} presenta las entidades externas y los flujos de informaci\'on identificados a partir del dominio del negocio. Este contexto es una \emph{propuesta de trabajo}: debe confirmarse, corregirse o ampliarse con el responsable de la organizaci\'on en la primera sesi\'on. No se presenta como hallazgo validado ni se apoya en transcripciones de otras organizaciones.
+El l\'imite del Sistema de Gesti\'on para Restaurante con IA (SGR-IA) se ubica en la interfaz entre la operaci\'on de sala, cocina, caja e inventario de El Balc\'on y las personas que interact\'uan con ella. La figura~\ref{fig:contexto} presenta las entidades externas y los flujos de informaci\'on identificados a partir del dominio del negocio y de tres entrevistas de campo verificadas (\texttt{ENTR-01}, \texttt{ENTR-02} y \texttt{ENTR-04}), aplicadas con la gu\'ia corregida de 45 preguntas. La norma ISO/IEC/IEEE 29148:2018 \cite{iso29148} se emplea como marco de referencia para la identificaci\'on de partes interesadas y la elicitaci\'on de necesidades; en coherencia con ese marco, el diagrama distingue las entidades que interact\'uan con el sistema de los sistemas externos que quedan fuera de alcance, como la facturaci\'on electr\'onica.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.90\linewidth]{figuras/contexto.png}
-\caption{Contexto propuesto del SGR-IA y entidades externas.}
+\caption{Contexto del SGR-IA y entidades externas.}
 \label{fig:contexto}
 \end{figure}
 
-La norma ISO/IEC/IEEE 29148:2018 requiere identificar a las partes interesadas y definir el l\'imite del sistema antes de especificar requisitos \cite{iso29148}. En coherencia con ese requerimiento, el diagrama distingue las entidades que interact\'uan con el sistema de los sistemas externos que quedan fuera de alcance, como la facturaci\'on electr\'onica.
-
-\subsection{Ocho perspectivas de an\'alisis del contexto}
-La tabla~\ref{tab:perspectivas} organiza el an\'alisis en ocho perspectivas. Cada fila formula una pregunta verificable y registra su estado actual. La etiqueta \emph{Por validar} significa que todav\'ia no existe evidencia original de El Balc\'on en el repositorio; por tanto, no se afirma ning\'un dato medido de la organizaci\'on.
+\subsection{Participantes de campo y trato de la informaci\'on}
+Las transcripciones corregidas \texttt{ENTR-01}, \texttt{ENTR-02} y \texttt{ENTR-04} son evidencia de campo obtenida por el equipo en El Balc\'on. Usan \'unicamente c\'odigos de participante y no contienen nombres, c\'edulas, tel\'efonos ni correos. \texttt{ENTR-03} se descart\'o: su PDF es anterior a la grabaci\'on y no existe una transcripci\'on hecha de esa sesi\'on (ver \texttt{INTEGRIDAD.md}); por eso sus datos no se usan como hallazgos y la entrevista queda pendiente de repetir. Por decisi\'on de custodia, las transcripciones, los audios y las grabaciones permanecen en la carpeta privada \texttt{@uteq.edu.ec}; en este documento solo se usan par\'afrasis an\'onimas, sin citas textuales, porque \texttt{ENTR-02} no autoriz\'o citar frases literalmente ni depositar sus datos en un repositorio abierto. Los originales firmados de los cuatro formularios de consentimiento se recibieron el 21/11 y se custodian en la carpeta privada; sus nombres, fechas y huellas constan en el manifiesto. La fecha manuscrita de cada formulario no puede leerse con fiabilidad en la copia digital, por lo que no se afirma que el consentimiento haya sido previo a las sesiones. Las fechas de las sesiones verificadas son 18/11 (\texttt{ENTR-01}), 18/11 a las 23:18 (\texttt{ENTR-02}) y 20/11 (\texttt{ENTR-04}); sus duraciones son 21:26, 17:23 y 14:43, tomadas de las grabaciones. Adem\'as de los videos, se recibieron los audios de las cuatro sesiones en \texttt{audio.p.zip} y se conservan con los c\'odigos \texttt{ENTR-01} a \texttt{ENTR-04}; sus duraciones y huellas figuran en el manifiesto como EV-18 a EV-21. El audio de \texttt{ENTR-03} no se usa para validar ninguna transcripci\'on. El informe no reproduce fragmentos de audio ni datos personales de los participantes.
 
 \begin{table}[htbp]
 \centering
 \footnotesize
-\begin{tabularx}{\linewidth}{|p{2.5cm}|X|p{2.1cm}|}
+\begin{tabularx}{\linewidth}{|p{1.7cm}|X|p{2.0cm}|p{2.5cm}|}
 \hline
-\thdr{Perspectiva} & \thdr{Pregunta que debe responder la elicitaci\'on} & \thdr{Estado}\\
+\thdr{C\'odigo} & \thdr{Rol informado} & \thdr{Antig\"uedad} & \thdr{Volumen informado (normal / alto)}\\
 \hline
-Objetivos de negocio & \iquest{Qu\'e problemas operativos desea resolver el responsable y c\'omo se medir\'a el \'exito?} & Por validar\\
+ENTR-01 & Atenci\'on al cliente y apoyo en cocina & 1 a\~no 1 mes & 25--30 / 50 personas\\
 \hline
-Usuarios y roles & \iquest{Qui\'enes intervienen en pedido, cocina, caja e inventario y con qu\'e autoridad deciden?} & Por validar\\
+ENTR-02 & Ayudante de cocina & 2 a\~nos & 25 / 35 platos\\
 \hline
-Tareas y flujos & \iquest{C\'omo se registr\'o, transit\'o y cerr\'o un pedido real en un turno de mayor demanda?} & Por validar\\
-\hline
-Informaci\'on y datos & \iquest{Qu\'e datos se anotan hoy, en qu\'e soporte y qui\'en los corrige cuando hay error?} & Por validar\\
-\hline
-Funciones del sistema & \iquest{Qu\'e acciones debe realizar el sistema y cu\'ales permanecen fuera del l\'imite?} & Propuesta en \S~1\\
-\hline
-Comportamiento y estados & \iquest{Qu\'e estados tiene un pedido y qu\'e eventos autorizan cada cambio de estado?} & Por validar\\
-\hline
-Calidad y atributos & \iquest{Qu\'e niveles de tiempo, exactitud, disponibilidad y privacidad son cr\'iticos?} & Metas en \S~1\\
-\hline
-Restricciones e interfaces & \iquest{Qu\'e conectividad, horarios, normas y sistemas externos limitan la soluci\'on?} & Parcial en \S~1\\
+ENTR-04 & Cajera & 3 a\~nos & 60 / 120 pedidos\\
 \hline
 \end{tabularx}
-\caption{Ocho perspectivas de an\'alisis del contexto.}
+\caption{Participantes de campo y vol\'umenes informados por rol.}
+\label{tab:participantes}
+\end{table}
+
+El rol de cada fila es el que la persona declara en su transcripci\'on. \texttt{ENTR-03} (auxiliar de cocina) no figura en la tabla porque se descart\'o y se repite; sus datos no se usan como hallazgos.
+
+Las cifras de la tabla~\ref{tab:participantes} no son homog\'eneas: cada persona mide una unidad distinta (personas, platos o pedidos) en d\'ias diferentes. Por ello no se promedian ni se presentan como un dato \'unico de la organizaci\'on; quedan sujetas a confirmaci\'on con el responsable. Las fechas y duraciones reales, tomadas de las grabaciones y de lo informado por el equipo, se registran en el manifiesto; dos de los videos llevan en su t\'itulo original el nombre del l\'ider, quien realiz\'o y grab\'o las entrevistas.
+
+\subsection{Ocho perspectivas de an\'alisis del contexto}
+La tabla~\ref{tab:perspectivas} actualiza las ocho perspectivas con los hallazgos de \texttt{ENTR-01}, \texttt{ENTR-02} y \texttt{ENTR-04}. Cuando la informaci\'on solo proviene de la propuesta inicial se conserva la etiqueta \emph{propuesta}; cuando proviene de las entrevistas se indica el c\'odigo del participante. Ninguna celda afirma una meta cuantitativa acordada con el responsable, porque esa validaci\'on a\'un no se ha realizado.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{|p{2.5cm}|X|p{2.0cm}|}
+\hline
+\thdr{Perspectiva} & \thdr{Hallazgo de campo o propuesta} & \thdr{Estado}\\
+\hline
+Objetivos de negocio & Reducir la espera y los errores; molestias declaradas: cierre de caja de una hora o m\'as (ENTR-04), preparaci\'on al instante con espera en horas pico (ENTR-01) y avisos de d\'ias sin servicio (ENTR-01). & Parcial\\
+\hline
+Usuarios y roles & Tres personas en el local (ENTR-01); la compra la decide la jefa y el administrador supervisa (ENTR-01, ENTR-04); el due\~no recibe un resumen semanal (ENTR-04). Roles entrevistados: atenci\'on al cliente y cocina, cocina y caja. & Campo\\
+\hline
+Tareas y flujos & Comanda en papel que pasa por una ventanilla a cocina, preparaci\'on al instante y cobro en caja (ENTR-01, ENTR-04). Domicilio por WhatsApp o llamada, anotado en una hoja y repartido en moto (ENTR-01, ENTR-04). Reservas anotadas por mesa (ENTR-02). Solicitudes especiales avisadas de palabra, a veces sin registro (ENTR-04). & Campo\\
+\hline
+Informaci\'on y datos & Notas de venta y cuaderno (ENTR-01, ENTR-02); libreta, calculadora y cuadernos de ventas que al final pasan a una hoja y luego a Excel (ENTR-04). Errores por letra poco clara o por cambios que el cliente no avisa (ENTR-04). Inventario semanal (ENTR-01) o diario y semanal (ENTR-02); precios y existencias dif\'iciles de mantener al d\'ia (ENTR-04). & Campo\\
+\hline
+Funciones del sistema & Registro de pedidos, reservas, inventario, caja y reportes; la facturaci\'on electr\'onica permanece fuera del l\'imite (secci\'on~\ref{sec:alcance}). & Propuesta\\
+\hline
+Comportamiento y estados & Pedido tomado, en preparaci\'on, listo (se avisa con campanita o de palabra) y cobrado (ENTR-01, ENTR-02, ENTR-04). Domicilio: tomado por WhatsApp o llamada, preparado, avisado y entregado en moto (ENTR-01, ENTR-04). Hoy no hay estados inform\'aticos. & Parcial\\
+\hline
+Calidad y atributos & Errores \emph{pocas veces al mes} (ENTR-01, ENTR-04) o \emph{pocas veces} (ENTR-02), sin tasa medida; la espera concentra los reclamos (ENTR-01, ENTR-02, ENTR-04) y el cobro en horas pico es la tarea m\'as dif\'icil para caja (ENTR-04); se pide cuidar los datos personales y mantener el dinero bajo control humano (ENTR-01, ENTR-04). & Campo\\
+\hline
+Restricciones e interfaces & WhatsApp y llamadas, efectivo, transferencia y tarjeta, reparto en moto, facturaci\'on electr\'onica fuera de alcance y recetas no escritas (ENTR-01, ENTR-02, ENTR-04); comparaci\'on de precios entre proveedores (ENTR-02). & Parcial\\
+\hline
+\end{tabularx}
+\caption{Ocho perspectivas del contexto actualizadas con entrevistas de campo.}
 \label{tab:perspectivas}
 \end{table}
 
-La tabla ser\'a revisada en la sesi\'on S5 con el responsable de la organizaci\'on. Hasta entonces, las celdas \emph{Por validar} no deben interpretarse como hallazgos de campo.
+La tabla~\ref{tab:perspectivas} ser\'a revisada con el responsable de la organizaci\'on para cerrar metas medibles, estados autorizados y prioridades. Las celdas marcadas como \emph{parcial} o \emph{propuesta} no deben interpretarse como acuerdos validados.

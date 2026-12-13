@@ -1,5 +1,5 @@
 @startuml
-title Contexto propuesto del SGR-IA - Anaranjoa-UX
+title Contexto propuesto del SGR-IA - El Balcón
 left to right direction
 
 actor "Cliente (CLI-01)" as CLI

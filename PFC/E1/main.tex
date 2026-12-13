@@ -1,15 +1,16 @@
-﻿\documentclass[11pt,a4paper]{article}
+\documentclass[11pt,a4paper]{article}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[spanish,es-tabla]{babel}
-\usepackage[a4paper,top=2.5cm,bottom=2.3cm,left=2.2cm,right=2.2cm,headheight=28pt]{geometry}
+\usepackage[a4paper,top=1.6cm,bottom=1.4cm,left=1.15cm,right=1.15cm,headheight=26pt]{geometry}
 \usepackage{array}
 \usepackage{tabularx}
 \usepackage{booktabs}
 \usepackage{colortbl}
 \usepackage{xcolor}
 \usepackage{enumitem}
+\usepackage{multirow}
 \usepackage{fancyhdr}
 \usepackage{lastpage}
 \usepackage[most]{tcolorbox}
@@ -38,8 +39,8 @@
 \renewcommand{\footrulewidth}{0.4pt}
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
-\renewcommand{\arraystretch}{1.2}
+\setlength{\parskip}{2.5pt}
+\renewcommand{\arraystretch}{1.0}
 
 \begin{document}
 
@@ -103,26 +104,24 @@
 \input{secciones/01_ficha_alcance}
 
 % ==============================================================================
-% SECCION 2: PARTES INTERESADAS (Sanchez Centeno Roselyn Andreina)
+% SECCIONES 5 A 10: PARTES INTERESADAS, CONTEXTO, PLAN, GESTION, TRAZABILIDAD Y ANALISIS
 % ==============================================================================
 \input{secciones/02_partes_interesadas}
 \input{secciones/03_contexto}
 \input{secciones/03_plan_elicitacion}
 \input{secciones/04_gestion_proyecto}
-
-% ==============================================================================
-% SECCIONES 6 Y 7: TRAZABILIDAD Y ANALISIS CRITICO (Sanchez Centeno Roselyn Andreina)
-% ==============================================================================
 \input{secciones/05_trazabilidad}
 \input{secciones/06_analisis_critico}
 
-\newpage
+% ==============================================================================
+% APENDICES: INSTRUMENTOS (Naranjo Alfonzo Anthony Alexander)
+% ==============================================================================
+
 \appendix
 \input{instrumentos/guion_entrevista}
 \input{instrumentos/cuestionario}
 \input{instrumentos/guia_observacion_taller}
-\newpage
+\enlargethispage{48pt}
 \printbibliography[title={Referencias}]
 
 \end{document}
-

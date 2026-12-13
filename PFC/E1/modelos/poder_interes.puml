@@ -1,5 +1,5 @@
 @startuml
-title Matriz poder-interes - roles de Anaranjoa-UX
+title Matriz poder-interes - roles de El Balcón
 
 rectangle "ALTO PODER / ALTO INTERES\nGestionar de cerca" as Q1 #FFC7C7
 rectangle "ALTO PODER / BAJO INTERES\nMantener satisfecho" as Q2 #FFE3C7
