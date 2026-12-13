@@ -55,10 +55,13 @@ El manifiesto que se subió el 21/11 dice que el 20/11 hubo un intento que no se
 guardó y que la sesión se repitió el 21/11. Eso es un relato del equipo. Los
 archivos no lo demuestran: del 20/11 no queda grabación, solo el PDF; y del
 21/11 queda el video, pero no hay ninguna transcripción hecha a partir de él.
-La foto del consentimiento de ENTR-03 se guardó el 21/11 a las 17:54, después de
-todo. El adendum de consentimiento se escribió el 21/11 a las 14:17, media hora
-antes de la reunión de Teams: eso indica que el texto de la transcripción ya
-existía antes de esa reunión, no que el consentimiento fuera previo.
+Los archivos de ENTR-03 muestran que el adendum se guardó el 21/11 a las 14:17
+y la foto del consentimiento a las 17:54. Eso es el orden de los archivos, no
+la fecha de firma: la fecha manuscrita del formulario no se lee con fiabilidad
+en la copia digital, así que no afirmo que el consentimiento haya sido firmado
+antes ni después de la sesión. Lo único que sostengo es que el PDF de la
+transcripción es del 20/11 y la grabación del 21/11, y que no hay una
+transcripción hecha de esa grabación.
 
 ## 4. Qué hago con ENTR-03
 
@@ -78,12 +81,46 @@ entrevistas»: dice tres verificadas y una por repetir.
 ## 5. Lo que sí queda en pie
 
 ENTR-01 (18/11), ENTR-02 (18/11 a las 23:18) y ENTR-04 (20/11) tienen video,
-audio, transcripción y consentimiento. Las fechas de las sesiones se sostienen
-con los archivos; la fecha manuscrita de los consentimientos no se lee y no
-afirmo que fueran anteriores. Eso sigue siendo una limitación, igual que el ítem
-de depósito en repositorio abierto de ENTR-03, que quedó sin respuesta.
+audio, transcripción y consentimiento. La fecha manuscrita de los
+consentimientos no se lee y no afirmo que fueran anteriores a las sesiones.
+
+Para comprobar que cada PDF no es anterior a su video, comparé la fecha interna
+de creación de cada PDF con el fin de la grabación. Los tiempos locales están
+en hora de Ecuador (UTC-5).
+
+| Código | Inicio del video | Duración | Fin del video (local) | PDF (fecha interna) | Resultado |
+|---|---|---|---|---|---|
+| ENTR-01 | 2026-11-18 04:11:57 UTC = 17/11 23:11:57 | 21:26 | 17/11 23:33:23 | 20/11 22:19:21 | PDF posterior |
+| ENTR-02 | 18/11 23:18:24 | 17:23 | 18/11 23:35:47 | 20/11 22:19:21 | PDF posterior |
+| ENTR-04 | sin marca en el MP4 | 14:43 | no determinable | 20/11 22:19:21 | no comparable |
+
+La fecha 18/11 de ENTR-01 es la etiqueta del archivo y del manifiesto; la
+cabecera del video está en UTC y, en hora local, la sesión empezó el 17/11 a
+las 23:11:57. Lo dejo anotado para que no se lea como una fecha distinta.
+
+Los tres PDF tienen la misma fecha interna (20/11 a las 22:19:21), lo que
+indica que se generaron en un mismo lote. Eso descarta que sean anteriores a
+los videos de ENTR-01 y ENTR-02, pero no prueba por sí solo que cada PDF se
+haya transcrito de esa grabación. En ENTR-04 el MP4 no trae marca de creación
+(`mvhd`, `tkhd` y `mdhd` en cero) y el MP3 no trae fecha, así que la
+comparación no es posible; queda como limitación, no como descarte.
+
+Por eso el informe ya no dice «tres entrevistas verificadas»: dice «tres
+entrevistas de campo», y esta nota es la que sostiene qué se comprobó y qué no.
+
+### 5.1. El cierre de caja de ENTR-04
+
+La cifra anterior decía «unas 12 h» y el texto nuevo dice «aproximadamente una
+hora o más». La transcripción de ENTR-04 dice: «Cerrar la caja de manera diaria
+y pasar todo al Excel, lo cual me toma aproximadamente una hora o más». La
+cifra de 12 h no tenía respaldo en la transcripción; por eso se corrigió y se
+conserva la formulación de la participante.
 
 ## 6. La declaración de inteligencia artificial
 
-No la toco en esta revisión. Sigue como está en la sección 4 de la ficha de
-alcance, y esta nota no la modifica.
+La declaración de la sección 4 de la ficha de alcance quedó actualizada con las
+tres sesiones registradas: OpenCode el 19/11/2026, OpenAI Codex el 5/12/2026 y
+la revisión con OpenCode y Claude el 12/12/2026. Las herramientas no realizaron
+entrevistas, no autenticaron archivos privados y no generaron evidencia de
+campo. El contenido técnico, las decisiones de alcance y la responsabilidad de
+lo publicado son del equipo; esta nota no sustituye esa declaración.
