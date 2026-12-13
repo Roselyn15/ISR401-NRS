@@ -29,12 +29,18 @@ En ENTR-03 la grabación también existe, pero la transcripción no sale de ella
 
 | Entrevista | Rol | Fecha y hora de la sesión | Cómo lo verifiqué |
 |---|---|---|---|
-| ENTR-01 | Administradora | 2026-11-18 | video y audio guardados con `20261118` |
-| ENTR-02 | Cocinera | 2026-11-18, 23:18 | grabación de Teams `…-20261118_231804-…mp4`, con la misma huella que el video |
+| ENTR-01 | Atención al cliente y apoyo en cocina | 2026-11-18 | video y audio guardados con `20261118` |
+| ENTR-02 | Ayudante de cocina | 2026-11-18, 23:18 | grabación de Teams `…-20261118_231804-…mp4`, con la misma huella que el video |
 | ENTR-03 | Auxiliar de cocina | **descartada; se repite** | el PDF es del 20/11 a las 22:48 y la grabación de Teams del 21/11 a las 14:46 (ver abajo) |
 | ENTR-04 | Cajera | 2026-11-20 | video y audio guardados con `20261120` |
 
 Dos aclaraciones para que no haya confusión con los nombres de archivo:
+
+- **Roles.** El rol de esta tabla es el que cada persona declara en su
+  transcripción. Los nombres de los archivos de consentimiento conservan la
+  etiqueta inicial (`Administradora` para ENTR-01 y `Cocinera` para ENTR-02),
+  pero la transcripción de ENTR-01 describe atención al cliente y apoyo en
+  cocina, y la de ENTR-02, ayuda de cocina.
 
 - **ENTR-02.** El video, el audio y el consentimiento tienen `20261119` o
   `2026-11-19` en el nombre porque así se guardaron. La sesión que amparan es la

@@ -65,12 +65,32 @@ La tabla~\ref{tab:cronograma} planifica el trabajo desde la semana 4 hasta la se
 \end{table}
 
 \subsection{Plan de comunicaci\'on con la organizaci\'on}
-\begin{itemize}[leftmargin=18pt,itemsep=3pt]
-    \item \textbf{Canal:} correo institucional \texttt{@uteq.edu.ec} y mensajer\'ia acordada con AD-01; no se usan correos personales de participantes.
-    \item \textbf{Frecuencia:} un resumen an\'onimo despu\'es de cada sesi\'on y una validaci\'on formal al cierre de la entrega 1.
-    \item \textbf{Responsable:} el l\'ider concentra las solicitudes y devuelve los acuerdos; los dem\'as integrantes no contactan por separado sin coordinaci\'on.
-    \item \textbf{Registro:} cada contacto se anota en \texttt{evidencias/REGISTRO\_CONTACTO.md} y su respaldo privado se registra en el manifiesto con SHA-256.
-\end{itemize}
+\label{sec:comunicacion}
+La tabla~\ref{tab:comunicacion} precisa con qui\'en se comunica el equipo, en qu\'e momento del plan, por qu\'e canal y con qu\'e frecuencia. Las sesiones S1 a S5 corresponden al cronograma propuesto en la secci\'on~7; las fechas quedan sujetas a la disponibilidad confirmada por El Balc\'on.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{|p{2.4cm}|p{2.6cm}|X|p{2.7cm}|}
+\hline
+\thdr{Con qui\'en} & \thdr{Cu\'ando} & \thdr{Canal} & \thdr{Frecuencia}\\
+\hline
+AD-01 & S1 y S5 & Correo institucional \texttt{@uteq.edu.ec} y mensajer\'ia acordada & Una solicitud de agenda por sesi\'on y una validaci\'on formal al cierre de la entrega 1.\\
+\hline
+GO-01, MES-01, COC-01, COC-02 & S1 y S2 & Coordinaci\'on previa por AD-01; instrumentos impresos o digitales en la sesi\'on & Una convocatoria por sesi\'on y un resumen an\'onimo posterior.\\
+\hline
+CAJ-01, INV-01, DEL-01 & S3 & Correo institucional y cuestionario estandarizado & Una convocatoria y un recordatorio antes de la sesi\'on.\\
+\hline
+CLI-01, PRO-01 & S4 & Cuestionario an\'onimo distribuido por AD-01 & Una aplicaci\'on en la semana 6.\\
+\hline
+Equipo ISR-401 & Despu\'es de cada sesi\'on y al cierre & \texttt{evidencias/REGISTRO\_CONTACTO.md} y registro privado en el manifiesto & Un asiento por contacto y una revisi\'on final antes de la entrega.\\
+\hline
+\end{tabularx}
+\caption{Plan de comunicaci\'on con la organizaci\'on y el equipo.}
+\label{tab:comunicacion}
+\end{table}
+
+El l\'ider concentra las solicitudes y devuelve los acuerdos; los dem\'as integrantes no contactan a la organizaci\'on por separado sin coordinaci\'on. No se usan correos personales de participantes y cada contacto se anota en \texttt{evidencias/REGISTRO\_CONTACTO.md}, cuyo respaldo privado se registra en el manifiesto con SHA-256.
 
 \subsection{Registro de riesgos}
 La tabla~\ref{tab:riesgos} recoge riesgos espec\'ificos de la organizaci\'on y del contexto acad\'emico, con mitigaciones verificables.
@@ -101,5 +121,33 @@ R7 & Carga acad\'emica concurrente en semana 16 & Medio & Cerrar fuentes y compi
 \label{tab:riesgos}
 \end{table}
 
+La tabla~\ref{tab:gobierno_riesgos} completa los riesgos con probabilidad, responsable y se\~nal de alerta. La probabilidad es una estimaci\'on de planificaci\'on, no un dato medido.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{|p{1.0cm}|p{1.6cm}|p{2.6cm}|X|}
+\hline
+\thdr{ID} & \thdr{Prob.} & \thdr{Responsable} & \thdr{Se\~nal de alerta y acci\'on}\\
+\hline
+R1 & Media & L\'ider y AD-01 & Sin agenda antes de S1: reprogramar y enviar resumen breve.\\
+\hline
+R3 & Media & L\'ider y COC-01 & Cambio de rol antes de S2: repetir observaci\'on con el reemplazo.\\
+\hline
+R8 & Alta & L\'ider y custodio & Sin ratificaci\'on o respuesta sobre dep\'osito: solo par\'afrasis an\'onimas.\\
+\hline
+R9 & Media & Responsable de calidad & Nueva discrepancia de fecha: registrar en \texttt{INTEGRIDAD.md}, sin reescribir historial.\\
+\hline
+\end{tabularx}
+\caption{Gobierno de riesgos: probabilidad, responsable y se\~nal de alerta.}
+\label{tab:gobierno_riesgos}
+\end{table}
+
 \subsection{\'Etica, consentimiento y custodia}
-El tratamiento de datos se rige por la LOPDP \cite{lopdp2021} y por el C\'odigo de \'Etica de la ACM \cite{acm2018}. Se emplean c\'odigos de rol, se excluyen c\'edulas, tel\'efonos, correos personales, audios y firmas del repositorio p\'ublico, y se solicita consentimiento informado antes de aplicar cualquier instrumento. El modelo en blanco se entrega en \texttt{evidencias/MODELO\_CONSENTIMIENTO\_INFORMADO\_SGR1.tex}; una vez firmado, el original se guarda en la carpeta institucional privada \texttt{@uteq.edu.ec} y en el repositorio solo se registra su nombre de archivo, fecha, duraci\'on y huella SHA-256 en \texttt{evidencias/MANIFIESTO.md}. La carta de aceptaci\'on y el registro de primer contacto siguen la misma regla.
+\label{sec:custodia}
+El tratamiento de datos se rige por la LOPDP \cite{lopdp2021} y por el C\'odigo de \'Etica de la ACM \cite{acm2018}. Se emplean c\'odigos de rol, se excluyen c\'edulas, tel\'efonos, correos personales, audios y firmas del repositorio p\'ublico, y los cuatro originales firmados se recibieron como fotografías el 21/11, se custodian en la carpeta institucional privada \texttt{@uteq.edu.ec} y se registran como EV-14 a EV-17 con el formato \texttt{AAAA-MM-DD\_Rol\_Codigo\_Consentimiento}, sin nombres personales. La fecha manuscrita de cada formulario no puede leerse con fiabilidad en la copia digital, por lo que no se afirma que el consentimiento haya sido previo a las sesiones. El modelo en blanco se entrega en \texttt{evidencias/MODELO\_CONSENTIMIENTO\_INFORMADO\_SGR1.tex}; el repositorio incluye el modelo en blanco, sin datos personales, y remite al manifiesto para el registro de los originales firmados. La carta de aceptaci\'on y el registro de primer contacto siguen la misma regla. Los audios y videos de las entrevistas, las transcripciones y las actas permanecen en la carpeta privada; el repositorio solo publica sus nombres de archivo, fechas, duraciones y huellas SHA-256. Este procedimiento evita exponer datos personales y permite al docente verificar la custodia sin acceder a los originales desde un repositorio abierto.
+
+\subsection{Verificaci\'on de la evidencia de campo}
+El manifiesto \texttt{evidencias/MANIFIESTO.md} registra 21 evidencias privadas (EV-01 a EV-21) con nombre de archivo, fecha, duraci\'on cuando aplica y huella SHA-256. Las evidencias EV-01 y EV-02 documentan la aceptaci\'on de la organizaci\'on y el primer contacto; EV-03 a EV-06 son los archivos de transcripci\'on, incluido EV-05 (\texttt{ENTR-03}), que se conserva como antecedente de una entrevista descartada; EV-07 a EV-09 son adendums por \'items omitidos en la transcripci\'on; EV-10 a EV-13 son los videos; EV-14 a EV-17 son los formularios de consentimiento firmados; y EV-18 a EV-21 son los audios. Ning\'un archivo identificable se sube al repositorio.
+
+La verificaci\'on se apoya en tres criterios: (i) que el c\'odigo \texttt{ENTR-xx} sea el mismo en transcripci\'on, video, audio y formulario; (ii) que la fecha informada por el equipo y la duraci\'on del archivo coincidan con el registro; y (iii) que la huella SHA-256 permita comprobar que el archivo privado no cambi\'o. Cuando el nombre original de una grabaci\'on discrepaba con la fecha informada, se conserv\'o la fecha informada y se dej\'o constancia de la discrepancia en \texttt{INTEGRIDAD.md}. Este procedimiento no subsana la falta de consentimiento previo verificable; por eso el informe usa \'unicamente par\'afrasis an\'onimas y no publica citas textuales de las participantes.
