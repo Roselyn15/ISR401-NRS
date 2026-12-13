@@ -112,9 +112,15 @@ Las transcripciones `ENTR-01`, `ENTR-02` y `ENTR-04` son la evidencia de campo
 válida. Sus originales, audios, videos y consentimientos firmados permanecen en
 la carpeta privada `@uteq.edu.ec` y no se publican. `ENTR-03` se descartó porque
 su PDF es anterior a la grabación y no existe una transcripción hecha de esa
-sesión; se repite y no se usa como hallazgo. El detalle de fechas, huellas y
-custodia está en `PFC/E1/evidencias/MANIFIESTO.md`, y la revisión de integridad,
-en `INTEGRIDAD.md`, en la raíz del repositorio.
+sesión; se repite y no se usa como hallazgo.
+
+Para `ENTR-01` y `ENTR-02` se comparó la fecha interna de creación de cada PDF
+con el fin de su grabación: en ambos casos el PDF es posterior. En `ENTR-04` el
+video no trae marca de creación y el audio no trae fecha, así que esa
+comparación no es posible y queda anotada como limitación, no como descarte. El
+detalle de fechas, huellas, custodia y esta verificación está en
+`PFC/E1/evidencias/MANIFIESTO.md` y en `INTEGRIDAD.md`, en la raíz del
+repositorio.
 
 ## Normas del repositorio
 
