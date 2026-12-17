@@ -18,4 +18,3 @@ El PDF generado es `main.pdf`.
 ## Notas
 
 - No subir archivos auxiliares de LaTeX (`.aux`, `.log`, `.bbl`, `.bcf`, `.blg`, `.out`, `.run.xml`, `.toc`).
-- La declaración de IA está en `secciones/09_declaracion_ia.tex`; no modificar su contenido sin indicación del equipo.
