@@ -1,0 +1,39 @@
+\begin{tikzpicture}[
+    every node/.style={font=\scriptsize},
+    req/.style={draw=black!65,rounded corners=1pt,fill=white,minimum width=1.05cm,minimum height=0.45cm,inner sep=1.5pt},
+    ext/.style={req,fill=black!10,dashed},
+    arr/.style={-Stealth,draw=black!65,line width=0.4pt}
+]
+\node[font=\scriptsize\bfseries,anchor=west] at (0,0.7) {a) Ventas y pedidos};
+\node[req] (r01) at (6,0) {RF-01};
+\foreach \n/\x in {22/0.8,23/2.4,02/4.4,05/7.4,09/10}{\node[req] (r\n) at (\x,-1.1) {RF-\n};\draw[arr] (r01) -- (r\n.north);}
+\foreach \n/\x/\p in {03/3.4/02,04/5.2/02,06/7.4/05,10/9.2/09,11/10.8/09}{\node[req] (r\n) at (\x,-2.2) {RF-\n};\draw[arr] (r\p) -- (r\n.north);}
+\node[req] (r24) at (5.2,-3.3) {RF-24};
+\draw[arr] (r04) -- (r24);
+
+\begin{scope}[yshift=-4.7cm]
+\node[font=\scriptsize\bfseries,anchor=west] at (0,0.7) {b) Inventario e IA};
+\node[req] (i12) at (1.8,0) {RF-12};
+\node[req] (i15) at (5.2,0) {RF-15};
+\node[req] (i16) at (7.4,0) {RF-16};
+\node[ext] (i01) at (10,0) {RF-01};
+\node[req] (i13) at (0.8,-1.1) {RF-13};
+\node[req] (i14) at (2.8,-1.1) {RF-14};
+\node[req] (i17) at (5.2,-2.2) {RF-17};
+\node[req] (i18) at (8.8,-2.2) {RF-18};
+\foreach \a/\b in {12/13,12/14,14/17,15/17,16/17,16/18,01/18}{\draw[arr] (i\a) -- (i\b);}
+\end{scope}
+
+\begin{scope}[yshift=-8.6cm]
+\node[font=\scriptsize\bfseries,anchor=west] at (0,0.7) {c) Control y auditor\'ia};
+\node[ext] (c04) at (0.8,0) {RF-04};
+\node[ext] (c09) at (2.8,0) {RF-09};
+\node[ext] (c12) at (5.6,0) {RF-12};
+\node[ext] (c17) at (8.8,0) {RF-17};
+\node[req] (c20) at (1.8,-1.2) {RF-20};
+\node[req] (c25) at (5.6,-1.2) {RF-25};
+\node[req] (c26) at (8.8,-1.2) {RF-26};
+\node[req] (c19) at (5.6,-2.4) {RF-19};
+\foreach \a/\b in {04/20,09/20,12/25,17/26,19/20,19/25,19/26}{\draw[arr] (c\a) -- (c\b);}
+\end{scope}
+\end{tikzpicture}
