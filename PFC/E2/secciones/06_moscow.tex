@@ -1,7 +1,7 @@
 \section{Priorización MoSCoW}
 \label{sec:moscow}
 
-Priorizamos los 26 requisitos con MoSCoW. La categoría no mide dificultad técnica: mide cuánto duele que falte en la primera versión operativa. Añadimos dos columnas, valor y riesgo, porque una categoría sin motivo no se puede discutir: el valor dice cuánto aporta a la operación y el riesgo, qué se pierde si se posterga. La escala es alta, media o baja. La tabla~\ref{tab:moscow} recoge la decisión, y después explico los criterios que usamos para no caer en «todo es Must». La técnica MoSCoW (Must, Should, Could, Won't) se originó en el método DSDM \cite{clegg1994}, y priorizar es parte de la actividad de requisitos descrita en SWEBOK \cite{swebok2024}.
+Priorizamos los 26 requisitos con MoSCoW. La categoría no mide dificultad técnica: mide cuánto duele que falte en la primera versión operativa. Añadimos dos columnas, valor y riesgo, porque una categoría sin motivo no se puede discutir: el valor dice cuánto aporta a la operación y el riesgo, qué se pierde si se posterga. La escala es alta, media o baja. La tabla~\ref{tab:moscow} recoge la decisión, y después explico los criterios que usamos para no caer en «todo es Must».
 
 {\footnotesize
 \begin{longtable}{|p{1.0cm}|p{1.65cm}|p{1.1cm}|p{1.1cm}|p{10.0cm}|}
@@ -15,7 +15,7 @@ Priorizamos los 26 requisitos con MoSCoW. La categoría no mide dificultad técn
 \endhead
 RF-01 & \cellcolor{moscowmust}\textbf{Must} & Alto & Alto & Es la base del flujo: sin pedido registrado no hay comanda, cobro ni reporte. Postergarlo deja el primer corte sin producto.\\
 \hline
-RF-02 & \cellcolor{moscowmust}\textbf{Must} & Alto & Medio & Elimina la transcripción manual que reporta \texttt{ENTR-01}. Si se posterga, cocina sigue leyendo papel y la transcripción continúa.\\
+RF-02 & \cellcolor{moscowmust}\textbf{Must} & Alto & Medio & Elimina el paso manual de la comanda en papel por la ventanilla que describe \texttt{ENTR-04}. Si se posterga, cocina sigue leyendo papel y la transcripción continúa.\\
 \hline
 RF-03 & \cellcolor{moscowmust}\textbf{Must} & Alto & Medio & Sin aviso, el mesero depende de preguntar si el plato está listo; es una interrupción repetida que describe \texttt{ENTR-01}.\\
 \hline
@@ -31,7 +31,7 @@ RF-19 & \cellcolor{moscowmust}\textbf{Must} & Alto & Alto & El dinero y los dato
 \hline
 RF-20 & \cellcolor{moscowmust}\textbf{Must} & Alto & Alto & Audita cambios de pedido y cobros, que es la condición para reclamar diferencias en pedidos y cobros. Depende de RF-04, RF-09 y RF-19, todos Must.\\
 \hline
-RF-23 & \cellcolor{moscowmust}\textbf{Must} & Alto & Medio & RF-01 solo registra; sin estados no se sabe si el pedido está en preparación, listo o servido. \texttt{ENTR-01} y \texttt{ENTR-02} describen ese seguimiento.\\
+RF-23 & \cellcolor{moscowmust}\textbf{Must} & Alto & Medio & RF-01 solo registra; sin estados no se sabe si el pedido está en preparación, listo o servido. Las entrevistas no describen estados formales; los cinco estados son una decisión del equipo, pendiente de validar con \texttt{AD-01}.\\
 \hline
 RF-24 & \cellcolor{moscowmust}\textbf{Must} & Alto & Alto & Sin actualizar la comanda, cocina prepara la versión vieja después de un cambio. Es el error que reporta \texttt{ENTR-04} y afecta la preparación y el cobro.\\
 \hline
@@ -43,7 +43,7 @@ RF-08 & \cellcolor{moscowshould}\textbf{Should} & Alto & Medio & Las alergias y 
 \hline
 RF-11 & \cellcolor{moscowshould}\textbf{Should} & Medio & Bajo & El resumen semanal al dueño es una práctica que describe \texttt{ENTR-04}, pero al inicio se puede armar a partir del cierre diario.\\
 \hline
-RF-13 & \cellcolor{moscowshould}\textbf{Should} & Alto & Bajo & Evita los días sin servicio que reporta \texttt{ENTR-01}. Se posterga si el conteo manual ya cubre los insumos críticos.\\
+RF-13 & \cellcolor{moscowshould}\textbf{Should} & Alto & Bajo & Atiende la dificultad de saber cuánto queda de cada insumo (\texttt{ENTR-04}) y la falta de ingredientes en pleno servicio (\texttt{ENTR-02}). Se posterga si el conteo manual ya cubre los insumos críticos.\\
 \hline
 RF-14 & \cellcolor{moscowshould}\textbf{Should} & Medio & Medio & Resuelve C-1 y da trazabilidad al inventario. Sin ella, la alerta y la sugerencia pierden sustento.\\
 \hline
