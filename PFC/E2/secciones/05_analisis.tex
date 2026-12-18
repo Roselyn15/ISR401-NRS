@@ -2,7 +2,7 @@
 \label{sec:analisis}
 
 \subsection{Conflictos y su resolución}
-Encontramos cuatro conflictos. Ninguno se resolvió «por mayoría» ni por preferencia del equipo: cada uno tiene una decisión escrita, los requisitos que toca y la validación que falta. La tabla~\ref{tab:conflictos} los resume.
+Encontramos seis conflictos. Ninguno se resolvió «por mayoría» ni por preferencia del equipo: cada uno tiene una decisión escrita, los requisitos que toca y la validación que falta. La tabla~\ref{tab:conflictos} los resume.
 
 {\footnotesize
 \begin{longtable}{|p{1.0cm}|p{3.9cm}|p{5.9cm}|p{2.5cm}|p{1.8cm}|}
@@ -16,11 +16,15 @@ Encontramos cuatro conflictos. Ninguno se resolvió «por mayoría» ni por pref
 \endhead
 C-1 & \texttt{ENTR-01} revisa el inventario semanalmente; \texttt{ENTR-02} lo hace a diario y también semanal. Si se impone una sola frecuencia, una de las dos prácticas queda mal representada. & Se define la frecuencia por insumo: los perecederos y los de alta rotación se cuentan a diario; el resto, semanal. La conciliación general se mantiene semanal y cada conteo deja la diferencia justificada. & RF-12, RF-14, RF-13 & \texttt{INV-01} (S3)\\
 \hline
-C-2 & El alcance incluye un módulo de IA que sugiere reposición y productos; \texttt{ENTR-01} y \texttt{ENTR-04} piden que el dinero y las decisiones delicadas sigan bajo control humano. Un módulo que decida solo contradice esa petición. & La IA queda como asesor: sugiere, explica con qué datos sugiere y no ejecuta compras ni cobros, ni ajusta el inventario por su cuenta. Toda aceptación o rechazo se registra en la bitácora. & RF-17, RF-18, RF-26 & \texttt{AD-01} (S1 y S5)\\
+C-2 & El alcance incluye un módulo de IA que sugiere reposición y productos; \texttt{ENTR-01} pide mantener bajo control humano la información personal del personal y la interna del local (p.~4); \texttt{ENTR-04}, los cobros y el dinero (p.~5). Un módulo que decida solo contradice esa petición. & La IA queda como asesor: sugiere, explica con qué datos sugiere y no ejecuta compras ni cobros, ni ajusta el inventario por su cuenta. Toda aceptación o rechazo se registra en la bitácora. & RF-17, RF-18, RF-26 & \texttt{AD-01} (S1 y S5)\\
 \hline
 C-3 & El registro en papel y el aviso verbal son rápidos en hora pico; un formulario largo en pantalla puede volver más lento el servicio que el cuaderno. \texttt{ENTR-04} describe la comanda en papel y los avisos con campanita o de palabra. & El registro se reduce a los campos mínimos (mesa, ítems, observación) y funciona sin conexión con sincronización posterior. Si el equipo falla, el pedido se puede anotar y capturar después, pero el sistema no obliga a volver al papel. & RF-01, RF-02, RF-22 & Observación S2\\
 \hline
 C-4 & El domicilio necesita dirección y teléfono, y una reserva necesita un nombre; la LOPDP y la entrega~1 piden minimizar datos personales y no publicarlos. & Solo se piden los datos necesarios para operar: dirección y teléfono en domicilio, nombre o referencia en la reserva. Se muestran enmascarados a quien no los necesita, se conservan solo el tiempo operativo y nunca se publican en el repositorio. & RF-05, RF-07, RF-19 & \texttt{AD-01} (política de datos)\\
+\hline
+C-5 & \texttt{ENTR-02} no confiaría mucho en la IA porque el conocimiento del negocio lo tiene el personal (p.~5); \texttt{ENTR-04} la considera útil y necesaria, con capacitación previa y cuidado de los datos (p.~4). & Ninguna operación depende de la IA: las sugerencias no bloquean pedidos, cobros ni inventario y cualquier usuario puede ignorarlas. Se prevé capacitación antes de activarlas. & RF-17, RF-18, RF-26 & Pendiente con \texttt{AD-01}\\
+\hline
+C-6 & \texttt{ENTR-01} dice que la compra la decide la jefa (p.~3); \texttt{ENTR-02}, que hay un jefe principal que abastece y que se compara precio (p.~4); \texttt{ENTR-04}, que se repone según lo que falta y la experiencia del encargado de cocina (p.~3). Las tres personas nombran a alguien distinto como quien decide. & La alerta y la sugerencia las ve cocina o inventario, pero la decisión de comprar queda solo para administración, definida en los permisos (RF-19). Cada decisión queda en la bitácora (RF-26). & RF-13, RF-15, RF-17, RF-19, RF-26 & Pendiente con \texttt{AD-01}\\
 \hline
 \caption{Conflictos identificados, decisión y validación pendiente.}
 \label{tab:conflictos}
@@ -28,6 +32,8 @@ C-4 & El domicilio necesita dirección y teléfono, y una reserva necesita un no
 }
 
 El conflicto C-1 es el más incómodo porque las dos participantes describen prácticas reales y ninguna está equivocada. Resolverlo con una frecuencia única habría sido más simple, pero habría dejado fuera a una de las dos. C-2 es el que más riesgo tiene para el proyecto: si la IA sugiere y alguien la acepta sin leer, el control humano se vuelve un trámite. Por eso la bitácora registra quién aceptó y qué sugerencia aceptó, y no solo el resultado.
+
+Los conflictos C-5 y C-6 salen de la comparación entre personas, no de una decisión del equipo. En C-6 las tres entrevistas describen quién decide la compra con palabras distintas y no sabemos si hablan de la misma persona o de dos; por eso la resolución separa quién avisa de quién decide y deja a \texttt{AD-01} confirmar los nombres de los roles.
 
 \subsection{Dependencias entre requisitos}
 La tabla~\ref{tab:dependencias} y la figura~\ref{fig:dependencias} muestran qué requisito necesita de otro para poder verificarse. No es un diagrama de arquitectura: es el orden en que se pueden probar los requisitos sin construir cosas a medias.
