@@ -1,0 +1,46 @@
+\subsection{Criterios de aceptación de RF-01 a RF-13}
+\label{sec:criterios_a}
+
+Cada criterio se escribe como «dado / cuando / entonces» para que una persona que no escribió el requisito pueda probarlo. La columna «Meta propuesta» fija un umbral medible cuando el requisito lo admite; son metas que propone el equipo, no mediciones hechas en el local, y se validan con la administración (\texttt{AD-01}) antes de construir. Donde la columna dice «—», el criterio es de cumplimiento sí/no.
+
+{\footnotesize
+\begin{longtable}{|p{1.0cm}|p{4.3cm}|p{6.2cm}|p{3.5cm}|}
+\hline
+\thdr{ID} & \thdr{Dado / cuando} & \thdr{Entonces (resultado observable)} & \thdr{Meta propuesta}\\
+\hline
+\endfirsthead
+\hline
+\thdr{ID} & \thdr{Dado / cuando} & \thdr{Entonces (resultado observable)} & \thdr{Meta propuesta}\\
+\hline
+\endhead
+
+RF-01 & Un mesero autenticado abre un pedido en una mesa libre con dos ítems y luego abre otro en la misma mesa. & Cada pedido tiene identificador único, mesa, hora de apertura y, por ítem, cantidad y precio. El segundo pedido no sobrescribe al primero. & Campos obligatorios: solo mesa e ítems (coherente con C-3).\\
+\hline
+RF-02 & Un pedido de sala se guarda con una observación. & La comanda aparece en la pantalla de cocina con los mismos ítems y la misma observación, sin que nadie la teclee de nuevo. & Aparece en cocina en $\leq$ 5 s.\\
+\hline
+RF-03 & Cocina marca un ítem como listo. & El aviso llega solo al mesero que registró el pedido, con la hora; otro mesero no lo recibe. & Aviso en $\leq$ 5 s.\\
+\hline
+RF-04 & El mesero quita un ítem de un pedido ya enviado a cocina. & Sin motivo, el sistema rechaza el cambio. Con motivo, guarda la versión anterior con usuario y hora. & —\\
+\hline
+RF-05 & Se registra un pedido recibido por WhatsApp o llamada. & Sin dirección o teléfono no se puede guardar. Completo, aparece en la lista de domicilio, separado de los pedidos de sala. & —\\
+\hline
+RF-06 & Un pedido a domicilio está «en reparto» y lo consultan sala, caja y el repartidor asignado. & Los tres ven el mismo estado. Otro repartidor no ve ese pedido. & Estado actualizado en $\leq$ 10 s.\\
+\hline
+RF-07 & Existe una reserva activa para la mesa 4 a las 20:00 y se intenta registrar otra igual. & La segunda se rechaza y el mensaje indica mesa y hora en conflicto. Al cancelar la primera, la mesa queda libre en ese horario. & —\\
+\hline
+RF-08 & Se registra una alergia en un pedido. & La comanda de cocina la muestra resaltada y el historial del pedido la conserva. & —\\
+\hline
+RF-09 & Un pedido de 25,00 se paga con 10,00 en efectivo y 15,00 por transferencia; otro de 12,50 se paga con 20,00 en efectivo. & El primero muestra el desglose y la suma de pagos igual al total; si no coincide, no se cierra el pago. El segundo muestra cambio de 7,50. & —\\
+\hline
+RF-10 & Un turno de prueba tiene cinco pagos y el cajero declara 3,00 menos de lo registrado. & El cierre muestra el total por medio de pago, el número de pedidos y una diferencia de $-$3,00. & Cierre listo en $\leq$ 15 min, frente a «una hora o más» (\texttt{ENTR-04}, p.~4).\\
+\hline
+RF-11 & Pasan siete días con ventas registradas. & El reporte diario coincide con lo cobrado ese día y el semanal suma los siete días. Muestra los platos más vendidos sin edición manual. & Reporte generado en $\leq$ 1 min.\\
+\hline
+RF-12 & Un insumo con existencia 0 recibe una entrada de 10 kg y una salida de 3 kg. & La existencia es 7 kg. Un movimiento sin responsable no se guarda. & —\\
+\hline
+RF-13 & Un insumo con mínimo 2 kg pasa de 3 kg a 2 kg y luego sale otro kilo. & Aparece una sola alerta con el insumo y la cantidad faltante; no se repite. Desaparece cuando la existencia vuelve a superar el mínimo. & Alerta en $\leq$ 10 s.\\
+\hline
+\caption{Criterios de aceptación de RF-01 a RF-13.}
+\label{tab:criterios_a}
+\end{longtable}
+}
