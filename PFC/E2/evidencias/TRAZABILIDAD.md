@@ -66,7 +66,7 @@ ningún requisito porque sus datos no se usan. Lo mismo pasa con `EV-05`,
 | RF-19 | Alcance de la entrega 1 | EV-01, EV-02 | Todos | Must |
 | RF-20 | `ENTR-04` y alcance de la entrega 1 | EV-06/13/17/21 | CU-04, CU-05, CU-07, CU-08 | Must |
 | RF-21 | Alcance de la entrega 1 | — (decisión de alcance) | — | Could |
-| RF-22 | Riesgo R5 y restricción tecnológica de la entrega 1 | — (riesgo, no entrevista) | CU-01, CU-04, CU-05 | Should |
+| RF-22 | Riesgo R5 y restricción tecnológica de la entrega 1 | — (riesgo, no entrevista) | CU-01, CU-04, CU-05, CU-07, CU-08 | Should |
 | RF-23 | `ENTR-01`, `ENTR-02`, `ENTR-04` | EV-03/10/14/18, EV-04/11/15/19, EV-06/13/17/21 | CU-01, CU-05 | Must |
 | RF-24 | `ENTR-01`, `ENTR-04` | EV-03/10/14/18, EV-06/13/17/21 | CU-04 | Must |
 | RF-25 | `ENTR-01`, `ENTR-04` | EV-03/10/14/18, EV-06/13/17/21 | CU-14 | Should |
