@@ -1,10 +1,10 @@
-# TA-PFC-02 — Entrega 2 (PFC/E2)
+# TA-PFC-02 — Entrega 2 (TA-PFC-02)
 
 Informe LaTeX de la Entrega 2: elicitación con evidencias, análisis, priorización y casos de uso.
 
 ## Compilación
 
-Desde esta carpeta (`PFC/E2`):
+Desde esta carpeta (`TA-PFC-02`):
 
 ```bash
 pdflatex -interaction=nonstopmode main.tex
