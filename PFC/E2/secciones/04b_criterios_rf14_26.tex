@@ -1,0 +1,46 @@
+\subsection{Criterios de aceptación de RF-14 a RF-26}
+\label{sec:criterios_b}
+
+Los criterios siguen la misma forma y las mismas reglas que en la subsección anterior.
+
+{\footnotesize
+\begin{longtable}{|p{1.0cm}|p{4.3cm}|p{6.2cm}|p{3.5cm}|}
+\hline
+\thdr{ID} & \thdr{Dado / cuando} & \thdr{Entonces (resultado observable)} & \thdr{Meta propuesta}\\
+\hline
+\endfirsthead
+\hline
+\thdr{ID} & \thdr{Dado / cuando} & \thdr{Entonces (resultado observable)} & \thdr{Meta propuesta}\\
+\hline
+\endhead
+
+RF-14 & Un insumo definido como diario no tiene conteo al terminar el día; otro, definido como semanal, no lo tiene al terminar la semana. & Cada uno queda como pendiente en su periodo. Una conciliación con diferencia no se cierra sin justificación. & —\\
+\hline
+RF-15 & Se compran 5 kg de un insumo al proveedor A y luego al proveedor B. & Se muestran los dos últimos precios con proveedor y fecha, lado a lado. & —\\
+\hline
+RF-16 & Un plato tiene registrados 0,2 kg de un insumo por porción y se venden tres porciones. & El consumo teórico de ese insumo es 0,6 kg. & —\\
+\hline
+RF-17 & Un insumo tiene consumo registrado y existencia por debajo del mínimo. & La sugerencia muestra el consumo, la existencia y el mínimo que usó, y se recalcula si cambia el consumo. No genera ninguna compra por sí sola. & Sugerencia en $\leq$ 5 s.\\
+\hline
+RF-18 & Al registrar un pedido, el sistema sugiere un complemento. & Si el mesero acepta, se agrega el ítem; si rechaza, el pedido no cambia. En ambos casos queda registrada la decisión. & —\\
+\hline
+RF-19 & Un usuario de cocina intenta cobrar y otro ingresa una contraseña incorrecta. & El cobro se impide y el intento queda registrado. La contraseña incorrecta no da acceso. Cada acción permitida queda con el usuario. & —\\
+\hline
+RF-20 & Se modifica un pedido, se cobra otro y se hace un cierre; luego un usuario sin permiso intenta borrar asientos. & Hay un asiento por cada hecho, con usuario, fecha y hora. El borrado se impide. & Asiento visible en $\leq$ 5 s.\\
+\hline
+RF-21 & Se hace un respaldo, se altera un dato de prueba y se restaura. & Vuelve el valor respaldado y se informa la fecha del último respaldo exitoso. Si un respaldo falla, el sistema avisa. & Frecuencia por defecto: cada 24 h (configurable).\\
+\hline
+RF-22 & Se corta la conexión; se registran dos pedidos y un cobro; la conexión vuelve. & Los tres registros llegan una sola vez, con el mismo identificador. Si el corte ocurre durante la sincronización, no se duplican. & Sincroniza en $\leq$ 60 s tras volver la conexión.\\
+\hline
+RF-23 & Un pedido de sala cambia de tomado a cobrado. & Cada cambio de estado conserva hora y usuario; el estado anterior no se borra. & —\\
+\hline
+RF-24 & Se modifica un pedido ya enviado a cocina. & Cocina ve la versión nueva y el historial conserva la anterior con motivo, usuario y hora. & Cocina ve el cambio en $\leq$ 5 s.\\
+\hline
+RF-25 & Se ajusta la existencia de un insumo tras un conteo. & Se crea un asiento con usuario, fecha y hora. Un usuario sin permiso no puede borrarlo. & —\\
+\hline
+RF-26 & Se acepta, ajusta o rechaza una sugerencia de reposición. & Se crea un asiento con la sugerencia, la decisión, el usuario y la hora. & —\\
+\hline
+\caption{Criterios de aceptación de RF-14 a RF-26.}
+\label{tab:criterios_b}
+\end{longtable}
+}
