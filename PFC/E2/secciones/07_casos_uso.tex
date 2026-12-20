@@ -228,9 +228,11 @@ Excepciones &
 \begin{description}[leftmargin=14pt,itemsep=1pt,topsep=1pt]
     \item[E1] El monto recibido es menor que el total: el sistema no cierra el cobro y muestra la diferencia.
     \item[E2] Se intenta cobrar dos veces el mismo pedido: el sistema advierte y bloquea la segunda operación.
+    \item[E3] Se pierde la conexión durante el cobro: el sistema guarda la venta en el equipo, la marca \emph{pendiente de sincronizar} y la envía una sola vez al recuperar la conexión (RF-22).
+    \item[E4] Un usuario sin rol de caja intenta cobrar: el sistema lo impide y deja asentado el intento con usuario y hora (RF-19).
 \end{description}\\
 \hline
-Requisitos & RF-09, RF-19, RF-20.\\
+Requisitos & RF-09, RF-19, RF-20, RF-22.\\
 \hline
 Evidencia & \texttt{ENTR-04} (efectivo, transferencia y tarjeta; cobro en horas pico como la tarea más difícil para caja).\\
 \hline
@@ -276,9 +278,10 @@ Excepciones &
 \begin{description}[leftmargin=14pt,itemsep=1pt,topsep=1pt]
     \item[E1] La diferencia no tiene justificación: el sistema no permite cerrar y muestra los pedidos del turno para revisarlos.
     \item[E2] Se intenta cerrar un turno sin cobros: el sistema pide confirmación explícita y lo registra.
+    \item[E3] Hay cobros del turno pendientes de sincronizar: el sistema no cierra el turno hasta que se sincronicen, o permite un cierre parcial marcado como tal (RF-22).
 \end{description}\\
 \hline
-Requisitos & RF-09, RF-10, RF-11, RF-19, RF-20.\\
+Requisitos & RF-09, RF-10, RF-11, RF-19, RF-20, RF-22.\\
 \hline
 Evidencia & \texttt{ENTR-04} (cierre de caja de aproximadamente una hora o más; cuadernos de ventas que pasan a una hoja y luego a Excel; resumen semanal al dueño).\\
 \hline
@@ -336,6 +339,38 @@ Evidencia & \texttt{ENTR-01} y \texttt{ENTR-02} (control de inventario y reposic
 \end{tabularx}
 \caption{Especificación del caso de uso CU-14.}
 \label{tab:cu14}
+\end{table}
+
+\subsection{Relaciones entre casos de uso}
+Usamos las relaciones de UML~2.5.1 \cite{uml251}: \emph{include} cuando el caso base no se completa sin el incluido, y \emph{extend} cuando el caso extensor es opcional y solo ocurre bajo una condición. La figura~\ref{fig:relaciones} las muestra y la tabla~\ref{tab:relaciones} dice por qué.
+
+\begin{figure}[htbp]
+\centering
+\input{figuras/relaciones}
+\caption{Relaciones \emph{include} y \emph{extend} entre casos de uso.}
+\label{fig:relaciones}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{|p{1.7cm}|p{1.5cm}|p{1.5cm}|X|}
+\hline
+\thdr{Relación} & \thdr{Origen} & \thdr{Destino} & \thdr{Justificación}\\
+\hline
+include & CU-01 & CU-02 & Un pedido de sala no se completa si la comanda no llega a cocina (RF-02).\\
+\hline
+include & CU-05 & CU-02 & Un pedido a domicilio también necesita su comanda en cocina.\\
+\hline
+extend & CU-04 & CU-01 & Solo se modifica un pedido si ya fue enviado a cocina y el cliente cambia algo (RF-04).\\
+\hline
+extend & CU-06 & CU-01 & La sugerencia de complementarios es opcional y solo se aplica si el mesero la acepta (RF-18).\\
+\hline
+extend & CU-14 & CU-12 & La sugerencia de reposición solo se ofrece cuando ya se emitió una alerta de mínimo (RF-13, RF-17).\\
+\hline
+\end{tabularx}
+\caption{Relaciones entre casos de uso y su justificación.}
+\label{tab:relaciones}
 \end{table}
 
 \subsection{Cobertura de los casos de uso}

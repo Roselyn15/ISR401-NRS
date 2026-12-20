@@ -1,0 +1,17 @@
+\begin{tikzpicture}[
+    uc/.style={draw=black!70,ellipse,align=center,text width=2.3cm,minimum height=0.8cm,inner sep=1pt,font=\scriptsize},
+    rel/.style={draw=black!60,line width=0.4pt,dashed,-Stealth}
+]
+\node[uc] (c05) at (0,0) {CU-05 Pedido a domicilio};
+\node[uc] (c01) at (4.6,0) {CU-01 Registrar pedido de sala};
+\node[uc] (c02) at (2.3,-2.4) {CU-02 Enviar comanda a cocina};
+\node[uc] (c04) at (9.2,0) {CU-04 Modificar pedido enviado};
+\node[uc] (c06) at (4.6,2.4) {CU-06 Sugerir complementarios};
+\node[uc] (c14) at (9.2,-2.4) {CU-14 Sugerir reposici\'on};
+\node[uc] (c12) at (13.6,-2.4) {CU-12 Emitir alerta de reposici\'on};
+\draw[rel] (c01) -- node[above left,font=\scriptsize,pos=0.55] {\guillemotleft include\guillemotright} (c02);
+\draw[rel] (c05) -- node[above right,font=\scriptsize,pos=0.55] {\guillemotleft include\guillemotright} (c02);
+\draw[rel] (c04) -- node[above,font=\scriptsize] {\guillemotleft extend\guillemotright} (c01);
+\draw[rel] (c06) -- node[right,font=\scriptsize] {\guillemotleft extend\guillemotright} (c01);
+\draw[rel] (c14) -- node[above,font=\scriptsize] {\guillemotleft extend\guillemotright} (c12);
+\end{tikzpicture}
