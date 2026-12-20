@@ -1,0 +1,58 @@
+\subsection{Completitud por rol}
+La tabla~\ref{tab:completitud} midió la cobertura por área funcional. Aquí la miramos por rol, porque un requisito puede estar bien escrito y aun así no haber sido contado por quien lo va a usar. La tabla~\ref{tab:rol} dice quién habló en una entrevista y quién solo fue descrito por otra persona.
+
+{\footnotesize
+\begin{longtable}{|p{1.7cm}|p{3.7cm}|p{3.9cm}|p{5.4cm}|}
+\hline
+\thdr{Rol} & \thdr{Requisitos que usa} & \thdr{Quién lo describió} & \thdr{Estado}\\
+\hline
+\endfirsthead
+\hline
+\thdr{Rol} & \thdr{Requisitos que usa} & \thdr{Quién lo describió} & \thdr{Estado}\\
+\hline
+\endhead
+MES-01 & RF-01 a RF-08, RF-18, RF-23, RF-24 & \texttt{ENTR-01} y \texttt{ENTR-04} lo describen; la entrevista a un mesero (\texttt{ENTR-03}) se descartó & Cubierto por terceros. Falta validar con un mesero.\\
+\hline
+COC-01 & RF-02, RF-03, RF-08, RF-24 & \texttt{ENTR-02} (cocina) & Cubierto con una sola fuente.\\
+\hline
+CAJ-01 & RF-09 a RF-11, RF-19, RF-20, RF-22 & \texttt{ENTR-04} (caja) & Cubierto con una sola fuente.\\
+\hline
+AD-01 & RF-11, RF-15, RF-19 a RF-21 & Nadie lo entrevistó; lo mencionan las tres entrevistas & Sin voz propia. La validación con la administración sigue pendiente.\\
+\hline
+INV-01 & RF-12 a RF-17, RF-25, RF-26 & \texttt{ENTR-01} y \texttt{ENTR-02} hablan de inventario; no se entrevistó a un encargado & Cubierto por terceros con conflicto C-1.\\
+\hline
+DEL-01 & RF-05, RF-06 & \texttt{ENTR-01} y \texttt{ENTR-04} describen el domicilio & Sin voz propia. Falta hablar con un repartidor.\\
+\hline
+\caption{Cobertura por rol de usuario.}
+\label{tab:rol}
+\end{longtable}
+}
+
+Dos roles (AD-01 y DEL-01) no tienen voz propia y otros dos (MES-01 e INV-01) están descritos solo por otras personas. No lo escondemos: es la razón por la que las metas de la sección anterior y las reglas de permisos de RF-19 se marcan como pendientes de validación.
+
+\subsection{Requisitos no funcionales mínimos}
+El enunciado de la entrega pide requisitos funcionales, así que los no funcionales son un mínimo, no un catálogo. Los clasificamos con las características de ISO/IEC 25010 \cite{iso25010}. Cada uno se mide con un número o con una prueba sí/no. Los umbrales son metas que propone el equipo, salvo donde la columna «Origen» cita una entrevista o una norma.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{|p{1.4cm}|p{2.3cm}|X|p{3.4cm}|}
+\hline
+\thdr{ID} & \thdr{Característica} & \thdr{Enunciado medible} & \thdr{Origen}\\
+\hline
+RNF-01 & Eficiencia & Registrar un pedido o un cobro responde en $\leq$ 2 s con la carga de un día movido. & Hora pico como dificultad (\texttt{ENTR-04}, p.~2).\\
+\hline
+RNF-02 & Fiabilidad & Sin conexión, el sistema sigue registrando pedidos y cobros y no pierde ni duplica ninguno al sincronizar. & RF-22 y riesgo R5 de la entrega~1.\\
+\hline
+RNF-03 & Usabilidad & Un pedido de sala se registra con tres campos obligatorios o menos (mesa, ítems y, opcional, observación). & Conflicto C-3.\\
+\hline
+RNF-04 & Seguridad & Los datos personales se limitan a los necesarios y se muestran enmascarados a los roles que no los usan. Nadie sin permiso borra un asiento de bitácora. & LOPDP \cite{lopdp2021}, conflicto C-4 y RF-20.\\
+\hline
+RNF-05 & Fiabilidad & Un respaldo se restaura en $\leq$ 30 min y se informa la fecha del último respaldo exitoso. & RF-21; meta propuesta.\\
+\hline
+RNF-06 & Usabilidad & Una persona que no conoce el sistema completa un cobro con pago mixto en $\leq$ 3 min tras una explicación de 10 min. & Falta de capacitación como preocupación (\texttt{ENTR-04}, p.~4).\\
+\hline
+\end{tabularx}
+\caption{Requisitos no funcionales mínimos.}
+\label{tab:rnf}
+\end{table}
