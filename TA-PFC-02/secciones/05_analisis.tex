@@ -53,9 +53,11 @@ RF-03 & RF-02 & Sin comanda en cocina no hay plato que avisar.\\
 \hline
 RF-05 & RF-01 & El pedido a domicilio reutiliza el registro de pedido.\\
 \hline
-RF-04 & RF-02 & Solo se modifica un pedido que ya llegó a cocina.\\
+RF-04 & RF-02, RF-19 & Solo se modifica un pedido que ya llegó a cocina, y el cambio guarda el usuario que lo hizo.\\
 \hline
-RF-06 & RF-05 & El estado se consulta sobre un pedido a domicilio existente.\\
+RF-06 & RF-05, RF-19 & El estado se consulta sobre un pedido a domicilio existente, y cada repartidor ve solo los suyos.\\
+\hline
+RF-08 & RF-02, RF-07 & La solicitud se muestra en la comanda. RF-07 solo hace falta cuando la solicitud nace en una reserva; en un pedido se prueba sin él.\\
 \hline
 RF-09 & RF-01 & El cobro necesita un pedido con ítems y total.\\
 \hline
@@ -69,13 +71,13 @@ RF-17 & RF-14, RF-15, RF-16 & La sugerencia usa la existencia conciliada (que ya
 \hline
 RF-18 & RF-01, RF-16 & La sugerencia se calcula sobre el pedido y el recetario.\\
 \hline
-RF-20 & RF-04, RF-09, RF-19 & La bitácora de cambios y cobros necesita esas acciones y saber quién las hizo.\\
+RF-20 & RF-04, RF-09, RF-10, RF-19 & La bitácora de cambios, cobros y cierres necesita esas acciones y saber quién las hizo.\\
 \hline
 RF-21 & RF-01 a RF-16, RF-19, RF-20 y RF-22 a RF-25 & El respaldo cubre los datos operativos. No incluye RF-17, RF-18 ni RF-26: las sugerencias aún no están validadas y no forman parte del primer corte.\\
 \hline
-RF-22 & RF-01 & La operación sin conexión se prueba sobre el registro de pedidos.\\
+RF-22 & RF-01, RF-09 & La operación sin conexión se prueba sobre el registro de pedidos y de cobros.\\
 \hline
-RF-23 & RF-01 & El estado se actualiza sobre un pedido ya registrado.\\
+RF-23 & RF-01, RF-09, RF-19 & El estado se actualiza sobre un pedido ya registrado, el último estado es «cobrado» y cada cambio guarda el usuario.\\
 \hline
 RF-24 & RF-04 & La comanda se actualiza cuando cambia un pedido ya enviado.\\
 \hline
@@ -94,7 +96,7 @@ RF-26 & RF-17, RF-19 & Solo se audita una decisión cuando existe la sugerencia 
 \label{fig:dependencias}
 \end{figure}
 
-El camino crítico es RF-01 $\rightarrow$ RF-02 $\rightarrow$ RF-03 y RF-01 $\rightarrow$ RF-02 $\rightarrow$ RF-04 $\rightarrow$ RF-24: si el pedido no llega completo a cocina, o si la comanda no se corrige cuando cambia, lo demás pierde sentido. La identificación de usuarios (RF-19) condiciona la auditoría (RF-20, RF-25 y RF-26), y la IA (RF-17 y RF-18) queda al final porque depende de que existan inventario, recetas y ventas confiables. Ese orden coincide con el MoSCoW de la sección~\ref{sec:moscow}: no es casualidad, es la misma lectura del riesgo. La tabla y la figura usan las mismas relaciones; RF-21 no se dibuja porque depende del conjunto de datos operativos y no de un requisito único, y así se indica en la tabla.
+El camino crítico es RF-01 $\rightarrow$ RF-02 $\rightarrow$ RF-03 y RF-01 $\rightarrow$ RF-02 $\rightarrow$ RF-04 $\rightarrow$ RF-24: si el pedido no llega completo a cocina, o si la comanda no se corrige cuando cambia, lo demás pierde sentido. La identificación de usuarios (RF-19) condiciona la auditoría (RF-20, RF-25 y RF-26) y también los requisitos que guardan o limitan por usuario (RF-04, RF-06 y RF-23), y la IA (RF-17 y RF-18) queda al final porque depende de que existan inventario, recetas y ventas confiables. Ese orden coincide con el MoSCoW de la sección~\ref{sec:moscow}: no es casualidad, es la misma lectura del riesgo. La tabla y la figura usan las mismas relaciones; RF-21 no se dibuja porque depende del conjunto de datos operativos y no de un requisito único, y así se indica en la tabla.
 
 \subsection{Completitud}
 La tabla~\ref{tab:completitud} dice qué áreas quedan cubiertas y con qué solidez. La cobertura se mide por requisito verificable y por fuente, no por cantidad de páginas.
