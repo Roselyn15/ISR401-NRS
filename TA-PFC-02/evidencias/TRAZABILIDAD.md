@@ -16,22 +16,22 @@ manifiesto no se traza sola: se traza junto con las demás piezas de su sesión.
 |---|---|---|---|---|
 | EV-01 | Carta de aceptación firmada | 2026-11-18 (fecha impresa) | RF-19 | Habilita el estudio y el tratamiento de datos; no sostiene sola un requisito funcional. |
 | EV-02 | Registro del primer contacto | 2026-11-18, 1:20 pm | RF-19 | Identifica a `AD-01` como responsable de autorizar. |
-| EV-03 | Transcripción `ENTR-01.pdf` | 2026-11-18 | RF-01, RF-05, RF-12, RF-14, RF-15, RF-16 | Fuente principal de domicilio, inventario y compras. |
+| EV-03 | Transcripción `ENTR-01.pdf` | 2026-11-18 | RF-01, RF-05, RF-10, RF-12, RF-14, RF-15, RF-16 | Fuente principal de domicilio, inventario y compras. |
 | EV-04 | Transcripción `ENTR-02.pdf` | 2026-11-18, 23:18 | RF-01, RF-03, RF-07, RF-12, RF-13, RF-14, RF-15 | Fuente principal de cocina y reservas. |
 | EV-05 | Transcripción `ENTR-03.pdf` | 2026-11-20 (emisión) | — | Descartada: el PDF es anterior a la grabación. No se usa. |
 | EV-06 | Transcripción `ENTR-04.pdf` | 2026-11-20 | RF-01, RF-02, RF-03, RF-04, RF-05, RF-06, RF-08, RF-09, RF-10, RF-11, RF-13, RF-16, RF-20, RF-24 | Fuente principal de sala, caja, pagos y cierre. |
 | EV-07 | Adendum de consentimiento de `ENTR-03` | 2026-11-21 | — | Descartado junto con `ENTR-03`. |
-| EV-08 | Adendum de consentimiento de `ENTR-01` | 2026-11-21 | RF-01, RF-05, RF-12, RF-14, RF-15, RF-16 | Complementa el consentimiento de la sesión. |
+| EV-08 | Adendum de consentimiento de `ENTR-01` | 2026-11-21 | RF-01, RF-05, RF-10, RF-12, RF-14, RF-15, RF-16 | Complementa el consentimiento de la sesión. |
 | EV-09 | Adendum de consentimiento de `ENTR-04` | 2026-11-21 | RF-01, RF-02, RF-03, RF-04, RF-05, RF-06, RF-08, RF-09, RF-10, RF-11, RF-13, RF-16, RF-20, RF-24 | Complementa el consentimiento de la sesión. |
-| EV-10 | Video `ENTR-01_20261118_entrevista.mp4` | 2026-11-18 | RF-01, RF-05, RF-12, RF-14, RF-15, RF-16 | Misma sesión que EV-03. |
+| EV-10 | Video `ENTR-01_20261118_entrevista.mp4` | 2026-11-18 | RF-01, RF-05, RF-10, RF-12, RF-14, RF-15, RF-16 | Misma sesión que EV-03. |
 | EV-11 | Video `ENTR-02_20261119_entrevista.mp4` | 2026-11-18, 23:18 | RF-01, RF-03, RF-07, RF-12, RF-13, RF-14, RF-15 | Misma sesión que EV-04. |
 | EV-12 | Video `ENTR-03_20261121_entrevista.mp4` | 2026-11-21 | — | Video real, pero sin transcripción propia. No se usa. |
 | EV-13 | Video `ENTR-04_20261120_entrevista.mp4` | 2026-11-20 | RF-01, RF-02, RF-03, RF-04, RF-05, RF-06, RF-08, RF-09, RF-10, RF-11, RF-13, RF-16, RF-20, RF-24 | Misma sesión que EV-06. |
-| EV-14 | Consentimiento `ENTR-01` | 2026-11-18 | RF-01, RF-05, RF-12, RF-14, RF-15, RF-16 | Ampara la sesión cuyas piezas sostienen esos requisitos. |
+| EV-14 | Consentimiento `ENTR-01` | 2026-11-18 | RF-01, RF-05, RF-10, RF-12, RF-14, RF-15, RF-16 | Ampara la sesión cuyas piezas sostienen esos requisitos. |
 | EV-15 | Consentimiento `ENTR-02` | 2026-11-18 | RF-01, RF-03, RF-07, RF-12, RF-13, RF-14, RF-15 | Ampara la sesión cuyas piezas sostienen esos requisitos. |
 | EV-16 | Consentimiento `ENTR-03` | 2026-11-21 (foto) | — | No valida los datos de `ENTR-03`. |
 | EV-17 | Consentimiento `ENTR-04` | 2026-11-20 | RF-01, RF-02, RF-03, RF-04, RF-05, RF-06, RF-08, RF-09, RF-10, RF-11, RF-13, RF-16, RF-20, RF-24 | Ampara la sesión cuyas piezas sostienen esos requisitos. |
-| EV-18 | Audio `ENTR-01_audio_20261118.mp3` | 2026-11-18 | RF-01, RF-05, RF-12, RF-14, RF-15, RF-16 | Misma sesión que EV-03. |
+| EV-18 | Audio `ENTR-01_audio_20261118.mp3` | 2026-11-18 | RF-01, RF-05, RF-10, RF-12, RF-14, RF-15, RF-16 | Misma sesión que EV-03. |
 | EV-19 | Audio `ENTR-02_audio_20261119.mp3` | 2026-11-18, 23:18 | RF-01, RF-03, RF-07, RF-12, RF-13, RF-14, RF-15 | Misma sesión que EV-04. |
 | EV-20 | Audio `ENTR-03_audio_20261121.mp3` | 2026-11-21 | — | No se usa. |
 | EV-21 | Audio `ENTR-04_audio_20261120.mp3` | 2026-11-20 | RF-01, RF-02, RF-03, RF-04, RF-05, RF-06, RF-08, RF-09, RF-10, RF-11, RF-13, RF-16, RF-20, RF-24 | Misma sesión que EV-06. |
@@ -54,7 +54,7 @@ ningún requisito porque sus datos no se usan. Lo mismo pasa con `EV-05`,
 | RF-07 | `ENTR-02` | EV-04/11/15/19 | CU-09 | Could |
 | RF-08 | `ENTR-04` | EV-06/13/17/21 | CU-09 | Should |
 | RF-09 | `ENTR-04` | EV-06/13/17/21 | CU-05, CU-07, CU-08 | Must |
-| RF-10 | `ENTR-04` | EV-06/13/17/21 | CU-08 | Must |
+| RF-10 | `ENTR-01`, `ENTR-04` | EV-03/10/14/18, EV-06/13/17/21 | CU-08 | Must |
 | RF-11 | `ENTR-04` | EV-06/13/17/21 | CU-08, CU-10 | Should |
 | RF-12 | `ENTR-01`, `ENTR-02` | EV-03/10/14/18, EV-04/11/15/19 | CU-11, CU-14 | Must |
 | RF-13 | `ENTR-02`, `ENTR-04` | EV-04/11/15/19, EV-06/13/17/21 | CU-12, CU-14 | Should |
