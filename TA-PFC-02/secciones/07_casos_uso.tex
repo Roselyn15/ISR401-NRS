@@ -170,7 +170,7 @@ Flujo principal &
 Flujos alternativos &
 \begin{description}[leftmargin=14pt,itemsep=1pt,topsep=1pt]
     \item[A1] La dirección está fuera de la zona de reparto: el sistema lo advierte y el mesero rechaza el pedido o lo reprograma, dejando el motivo registrado.
-    \item[A2] El cliente no contesta al repartidor: el pedido pasa a \emph{no entregado}, se registra el intento y el repartidor devuelve el pedido; el cobro queda pendiente de decisión del administrador.
+    \item[A2] El cliente no contesta al repartidor: el pedido pasa a \emph{no entregado} (RF-06), se registra el intento en la bitácora (RF-20) y el repartidor devuelve el pedido; el cobro queda pendiente de decisión del administrador.
     \item[A3] La llamada se corta durante el registro: el sistema conserva un borrador y permite retomarlo sin volver a pedir los datos.
 \end{description}\\
 \hline
@@ -180,9 +180,9 @@ Excepciones &
     \item[E2] Se intenta cerrar un pedido sin cobro registrado: el sistema no lo marca como entregado y muestra el cobro pendiente.
 \end{description}\\
 \hline
-Requisitos & RF-05, RF-06, RF-02, RF-09, RF-19, RF-20, RF-22, RF-23.\\
+Requisitos & RF-02, RF-05, RF-06, RF-09, RF-19, RF-20, RF-22. Los estados del domicilio son los de RF-06; RF-23 trata solo los de sala.\\
 \hline
-Evidencia & \texttt{ENTR-01} (domicilio por WhatsApp o llamada, anotado en una hoja y repartido en moto; estados que solo se conocen al preguntar).\\
+Evidencia & \texttt{ENTR-01}, p.~2 (domicilio por WhatsApp o llamada, repartido en moto); \texttt{ENTR-04}, p.~2 (el pedido se anota en una hoja) y p.~4 (propone que el repartidor vea en el sistema qué pedidos debe enviar). Los nombres de los estados son una decisión del equipo.\\
 \hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-05.}
