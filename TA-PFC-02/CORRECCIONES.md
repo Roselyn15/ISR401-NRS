@@ -2,6 +2,16 @@
 
 Este archivo conserva, fuera del PDF, el registro de correcciones que pide la guía. Se mantiene en paralelo con la sección 2 del documento (`TA-PFC-02/secciones/02_correcciones.tex`).
 
+## Observaciones del docente sobre la entrega 1
+
+| Observación | Corrección | Dónde | Estado |
+|---|---|---|---|
+| Frases de asistente en `INTEGRIDAD.md` y el manifiesto | Jeanpierre reescribió los dos archivos | `ed92857`, `88f6e40`, `9e1c533` | Parcial: falta revisar frases parecidas |
+| `ENTR-03` anterior a su grabación | Quedó anulada: se subió por error el archivo de una simulación. No se usó para los requisitos | C-02; `7f0e00a` | Anulada |
+| Registro de contacto llenado el 21/11 | La reunión fue el 18, pero los datos se llenaron el 21 | C-06; `REGISTRO_CONTACTO.md` | No hay registro hecho el mismo día |
+| Consentimientos firmados antes de cada entrevista | Se declaró la limitación, sin cambiar fechas | Sección 3.3 del informe | Abierta: las fechas escritas no demuestran que la firma fuera previa |
+| Videos titulados «Reunión con…» | Se explicó que es el nombre que pone Teams a la grabación | `MANIFIESTO.md`, videos | Cerrada |
+
 ## A. Correcciones de la entrega 1 que se arrastran
 
 | ID | Hallazgo | Corrección | Respaldo | Estado |
@@ -40,7 +50,6 @@ La columna «Commit» indica dónde se ve el texto ya corregido en este reposito
 
 ## C. Abierto
 
-- Identificar qué observaciones hizo el docente sobre la entrega 1 y qué corrección responde a cada una. La tabla A todavía no lo indica.
 - Añadir las correcciones que se suban después del commit `185f9d8`.
 - Comprobar cada fuente contra transcripciones y consentimientos.
 - Evidencias que el docente pueda abrir, sin publicar lo que no tiene permiso.
