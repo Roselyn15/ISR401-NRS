@@ -24,7 +24,7 @@ C-4 & El domicilio necesita dirección y teléfono, y una reserva necesita un no
 \hline
 C-5 & \texttt{ENTR-02} no confiaría mucho en la IA porque el conocimiento del negocio lo tiene el personal (p.~5); \texttt{ENTR-04} la considera útil y necesaria, con capacitación previa y cuidado de los datos (p.~4). & Ninguna operación depende de la IA: las sugerencias no bloquean pedidos, cobros ni inventario y cualquier usuario puede ignorarlas. Se prevé capacitación antes de activarlas. & RF-17, RF-18, RF-26 & Pendiente con \texttt{AD-01}\\
 \hline
-C-6 & \texttt{ENTR-01} dice que la compra la decide la jefa (p.~3); \texttt{ENTR-02}, que hay un jefe principal que abastece y que se compara precio (p.~4); \texttt{ENTR-04}, que se repone según lo que falta y la experiencia del encargado de cocina (p.~3). Las tres personas nombran a alguien distinto como quien decide. & La alerta y la sugerencia las ve cocina o inventario, pero la decisión de comprar queda solo para administración, definida en los permisos (RF-19). Cada decisión queda en la bitácora (RF-26). & RF-13, RF-15, RF-17, RF-19, RF-26 & Pendiente con \texttt{AD-01}\\
+C-6 & \texttt{ENTR-01} dice que la compra la decide la jefa (p.~3); \texttt{ENTR-02}, que hay un jefe principal que abastece y que se compara precio (p.~4); \texttt{ENTR-04}, que se repone según lo que falta y la experiencia del encargado de cocina (p.~3). Las dos primeras apuntan a la jefatura; la tercera explica con qué criterio se repone, no quién aprueba la compra. & La alerta y la sugerencia las ve cocina o inventario, pero la decisión de comprar queda solo para administración, definida en los permisos (RF-19). Cada decisión queda en la bitácora (RF-26). & RF-13, RF-15, RF-17, RF-19, RF-26 & Pendiente con \texttt{AD-01}\\
 \hline
 \caption{Conflictos identificados, decisión y validación pendiente.}
 \label{tab:conflictos}
@@ -33,7 +33,7 @@ C-6 & \texttt{ENTR-01} dice que la compra la decide la jefa (p.~3); \texttt{ENTR
 
 El conflicto C-1 es el más incómodo porque las dos participantes describen prácticas reales y ninguna está equivocada. Resolverlo con una frecuencia única habría sido más simple, pero habría dejado fuera a una de las dos. C-2 es el que más riesgo tiene para el proyecto: si la IA sugiere y alguien la acepta sin leer, el control humano se vuelve un trámite. Por eso la bitácora registra quién aceptó y qué sugerencia aceptó, y no solo el resultado.
 
-Los conflictos C-5 y C-6 salen de la comparación entre personas, no de una decisión del equipo. En C-6 las tres entrevistas describen quién decide la compra con palabras distintas y no sabemos si hablan de la misma persona o de dos; por eso la resolución separa quién avisa de quién decide y deja a \texttt{AD-01} confirmar los nombres de los roles.
+Los conflictos C-5 y C-6 salen de la comparación entre personas, no de una decisión del equipo. En C-6, \texttt{ENTR-01} y \texttt{ENTR-02} hablan de la jefatura con palabras distintas y no sabemos si se refieren a la misma persona, mientras que \texttt{ENTR-04} menciona la experiencia del encargado de cocina; por eso la resolución separa quién avisa de quién decide y deja a \texttt{AD-01} confirmar los nombres de los roles.
 
 \subsection{Dependencias entre requisitos}
 La tabla~\ref{tab:dependencias} y la figura~\ref{fig:dependencias} muestran qué requisito necesita de otro para poder verificarse. No es un diagrama de arquitectura: es el orden en que se pueden probar los requisitos sin construir cosas a medias.
@@ -138,5 +138,5 @@ Facturación electrónica & — & Fuera de alcance & Excluida a propósito.\\
 
 \paragraph{Requisitos que se parecen y no son iguales.} RF-13 (alerta por mínimo) y RF-17 (sugerencia de reposición) se confunden fácil: la primera avisa que algo se acabó; la segunda propone cuánto comprar y por qué. RF-12 (movimientos) y RF-14 (conteo y conciliación) también se solapan: la primera registra el día a día; la segunda cierra la diferencia contra el conteo físico. Los separamos porque tienen pruebas distintas y porque mezclarlos habría producido un requisito imposible de verificar.
 
-\paragraph{Consistencia.} Revisamos que ningún requisito contradiga otro. El único choque posible era C-2 (IA que actúa sola), y quedó cerrado con la confirmación humana obligatoria. Los requisitos de esta entrega no usan metas numéricas no acordadas: las metas de la entrega~1 siguen pendientes de validación y no se colaron como criterios de aceptación.
+\paragraph{Consistencia.} Revisamos los requisitos contra los seis conflictos de la tabla~\ref{tab:conflictos}. Cada conflicto tiene una resolución escrita y los requisitos que toca la siguen, pero ninguna está validada por la organización, así que la consistencia es interna y provisional. Los criterios de aceptación incluyen metas numéricas propuestas por el equipo; las metas de negocio de la entrega~1 no se usan como criterio. Las dos quedan pendientes de validar con \texttt{AD-01}.
 
