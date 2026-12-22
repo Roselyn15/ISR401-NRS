@@ -16,11 +16,11 @@ Quien suba este archivo debe confirmar cada fila *Contrastada* en el original y 
 | AF-06 | Las reservas se anotan por mesa | RF-07 | `ENTR-02` p. 2 | Contrastada |
 | AF-07 | Alergias y celebraciones se avisan de palabra, a veces sin registro | RF-08 | `ENTR-04` p. 2 | Contrastada |
 | AF-08 | Medios de pago y división de cuentas lenta | RF-09 | `ENTR-04` p. 2 | Contrastada |
-| AF-09 | Cierre de caja y paso al Excel toman una hora o más | RF-10, C-03 | `ENTR-04` p. 4 | Contrastada |
+| AF-09 | Cierre de caja y paso al Excel toman una hora o más | RF-10, C-03 | `ENTR-04` p. 4. `ENTR-01` (pp. 2 y 4) también cierra caja, pero no dice cuánto tarda | Contrastada |
 | AF-10 | Informe diario y semanal de ventas para el dueño | RF-11 | `ENTR-04` p. 3 | Contrastada |
 | AF-11 | Frecuencia de inventario distinta entre entrevistadas (C-1) | RF-12, RF-14 | `ENTR-01` p. 3: semanal; `ENTR-02` p. 3: diario o semanal | Contrastada |
 | AF-12 | Se compara precio entre proveedores | RF-15 | `ENTR-02` p. 4 | Contrastada |
-| AF-13 | Las recetas no están escritas | RF-16 | `ENTR-04` p. 3 | Contrastada; la fuente de RF-16 se cambió a `ENTR-04` |
+| AF-13 | Las recetas no están escritas | RF-16 | `ENTR-04` p. 3; `ENTR-01` p. 3 describe porciones medidas | Contrastada; la fuente de RF-16 se cambió a `ENTR-04` y `ENTR-01` |
 | AF-14 | Los cinco estados del pedido | RF-23 | Ninguna entrevista los lista | Decisión del equipo |
 | AF-15 | Quién decide la compra o reposición (C-6) | C-6 | `ENTR-01` p. 3 y `ENTR-02` p. 4: la jefatura; `ENTR-04` p. 3: con qué criterio se repone | Contrastada; falta confirmar con `AD-01` |
 | AF-16 | Actitud ante la IA distinta entre personas (C-5) | C-5 | `ENTR-02` p. 5: poca confianza; `ENTR-04` p. 4: útil y necesaria | Contrastada |
