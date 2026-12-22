@@ -17,9 +17,9 @@ RF-01 & \cellcolor{moscowmust}\textbf{Must} & Alto & Alto & Es la base del flujo
 \hline
 RF-02 & \cellcolor{moscowmust}\textbf{Must} & Alto & Medio & Elimina el paso manual de la comanda en papel por la ventanilla que describe \texttt{ENTR-04}. Si se posterga, cocina sigue leyendo papel y la transcripción continúa.\\
 \hline
-RF-03 & \cellcolor{moscowmust}\textbf{Must} & Alto & Medio & Sin aviso, el mesero depende de preguntar si el plato está listo; es una interrupción repetida que describe \texttt{ENTR-01}.\\
+RF-03 & \cellcolor{moscowmust}\textbf{Must} & Alto & Medio & Sin aviso, el mesero depende de preguntar si el plato está listo; hoy el aviso se da con campanita, con señas o de palabra (\texttt{ENTR-02}, \texttt{ENTR-04}).\\
 \hline
-RF-04 & \cellcolor{moscowmust}\textbf{Must} & Alto & Alto & Los cambios de pedido ocurren y no quedan registrados (\texttt{ENTR-04}). Si el sistema no los captura, la comanda y el cobro divergen.\\
+RF-04 & \cellcolor{moscowmust}\textbf{Must} & Alto & Alto & El cliente cambia el pedido sin avisar y el mesero lo comunica en persona a cocina (\texttt{ENTR-04}). Si el sistema no los captura, la comanda y el cobro divergen.\\
 \hline
 RF-09 & \cellcolor{moscowmust}\textbf{Must} & Alto & Alto & El cobro maneja dinero y hoy se apoya en efectivo, transferencia y tarjeta (\texttt{ENTR-04}). Sin desglose por medio no hay cierre confiable.\\
 \hline
@@ -35,7 +35,7 @@ RF-23 & \cellcolor{moscowmust}\textbf{Must} & Alto & Medio & RF-01 solo registra
 \hline
 RF-24 & \cellcolor{moscowmust}\textbf{Must} & Alto & Alto & Sin actualizar la comanda, cocina prepara la versión vieja después de un cambio. Es el error que reporta \texttt{ENTR-04} y afecta la preparación y el cobro.\\
 \hline
-RF-05 & \cellcolor{moscowshould}\textbf{Should} & Alto & Medio & El domicilio es parte de la operación y hoy se anota en una hoja (\texttt{ENTR-01}). Se posterga porque depende de una sola fuente y de datos personales.\\
+RF-05 & \cellcolor{moscowshould}\textbf{Should} & Alto & Medio & El domicilio es parte de la operación y hoy se anota en una hoja (\texttt{ENTR-04}). Se posterga porque maneja datos personales y falta hablar con un repartidor.\\
 \hline
 RF-06 & \cellcolor{moscowshould}\textbf{Should} & Medio & Bajo & Resuelve la pregunta «¿ya salió?» sin llamar. Puede convivir un turno con el aviso por WhatsApp.\\
 \hline

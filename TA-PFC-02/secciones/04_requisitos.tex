@@ -17,11 +17,11 @@ RF-01 & El sistema debe registrar un pedido de sala con identificador único, me
 \hline
 RF-02 & Al guardar un pedido, el sistema debe remitir la comanda a la pantalla de cocina con los ítems y observaciones, sin que el personal la vuelva a transcribir. & Un pedido guardado en sala aparece en cocina con los mismos ítems y observaciones, sin intervención adicional. & \texttt{ENTR-04}: la comanda pasa por una ventanilla y se prepara por orden de llegada\\
 \hline
-RF-03 & Cuando cocina marque un ítem como listo, el sistema debe avisar al mesero que registró el pedido y conservar la hora del aviso. & Cocina marca listo y el aviso aparece solo en la pantalla del mesero correspondiente, con hora. & \texttt{ENTR-01}, \texttt{ENTR-02}: aviso con campanita o de palabra\\
+RF-03 & Cuando cocina marque un ítem como listo, el sistema debe avisar al mesero que registró el pedido y conservar la hora del aviso. & Cocina marca listo y el aviso aparece solo en la pantalla del mesero correspondiente, con hora. & \texttt{ENTR-02} (p.~3) y \texttt{ENTR-04} (p.~3): aviso con campanita, con señas o de palabra\\
 \hline
-RF-04 & El sistema debe permitir agregar, quitar o modificar ítems de un pedido ya enviado a cocina, exigiendo motivo y registrando usuario y hora del cambio. & Al modificar un pedido enviado, el sistema exige motivo y conserva la versión anterior con usuario y hora. & \texttt{ENTR-04}: cambios verbales y errores por letra poco clara\\
+RF-04 & El sistema debe permitir agregar, quitar o modificar ítems de un pedido ya enviado a cocina, exigiendo motivo y registrando usuario y hora del cambio. & Al modificar un pedido enviado, el sistema exige motivo y conserva la versión anterior con usuario y hora. & \texttt{ENTR-04}: el cliente cambia sin avisar y hay errores por letra poco clara (p.~2); el mesero va a cocina a comunicar el cambio (p.~3)\\
 \hline
-RF-05 & El sistema debe registrar un pedido a domicilio con nombre o referencia del cliente, dirección, teléfono, ítems y estado, y debe distinguirlo de un pedido de sala. & Se registra un pedido a domicilio y el sistema lo muestra separado de los de sala, con los datos mínimos completos. & \texttt{ENTR-01}: domicilio por WhatsApp o llamada, anotado en una hoja\\
+RF-05 & El sistema debe registrar un pedido a domicilio con nombre o referencia del cliente, dirección, teléfono, ítems y estado, y debe distinguirlo de un pedido de sala. & Se registra un pedido a domicilio y el sistema lo muestra separado de los de sala, con los datos mínimos completos. & \texttt{ENTR-01} (p.~2): domicilio por WhatsApp o llamada; \texttt{ENTR-04} (p.~2): se anota en una hoja\\
 \hline
 RF-06 & El sistema debe llevar el estado de un pedido a domicilio (tomado, en preparación, listo, en reparto, entregado o no entregado) y mostrarlo a sala, caja y al repartidor asignado. & Los tres roles consultan el mismo pedido y ven el mismo estado; el repartidor solo ve los pedidos que tiene asignados. Un pedido que no se pudo entregar aparece como no entregado. & \texttt{ENTR-01}: estados que solo se conocen al preguntar\\
 \hline
@@ -43,7 +43,7 @@ RF-14 & El sistema debe permitir definir por insumo si el conteo es diario o sem
 \hline
 RF-15 & El sistema debe registrar compras con proveedor, insumo, cantidad, precio y fecha, y mostrar el último precio por proveedor para comparar antes de reponer. & Dos compras del mismo insumo a proveedores distintos muestran ambos precios y sus fechas. & \texttt{ENTR-02}: comparación de precios; \texttt{ENTR-01}: la compra la decide la jefa\\
 \hline
-RF-16 & El sistema debe registrar por plato sus ingredientes y cantidades por porción, y usar esa información para calcular el consumo teórico de insumos. & Con una receta registrada y tres porciones vendidas, el consumo teórico coincide con ingredientes por porción por tres. & \texttt{ENTR-02}: recetas no escritas\\
+RF-16 & El sistema debe registrar por plato sus ingredientes y cantidades por porción, y usar esa información para calcular el consumo teórico de insumos. & Con una receta registrada y tres porciones vendidas, el consumo teórico coincide con ingredientes por porción por tres. & \texttt{ENTR-04} (p.~3): recetas no escritas; \texttt{ENTR-01} (p.~3): porciones medidas\\
 \hline
 RF-17 & El sistema debe sugerir la reposición de un insumo a partir del consumo registrado y la existencia actual, mostrando los datos que sostienen la sugerencia. & La pantalla de la sugerencia muestra consumo, existencia y mínimo usados; al cambiar el consumo, la sugerencia se recalcula. & Alcance de la entrega 1, pendiente de validar con \texttt{AD-01}\\
 \hline
@@ -51,17 +51,17 @@ RF-18 & El sistema debe sugerir productos complementarios al registrar un pedido
 \hline
 RF-19 & El sistema debe autenticar a cada usuario y asignarle permisos según su rol (mesero, cocina, caja, inventario, repartidor, administrador), de modo que un rol no ejecute acciones de otro. & Un usuario de cocina intenta cobrar y el sistema lo impide; cada acción queda asociada al usuario que la ejecutó. & Alcance de la entrega 1 y restricción de supervisión humana\\
 \hline
-RF-20 & El sistema debe registrar en una bitácora consultable cada cambio de pedido y cada cobro o cierre, con usuario, fecha y hora. & Un cambio de pedido y un cierre generan un asiento cada uno con usuario y hora; un usuario sin permiso no puede borrar asientos. & \texttt{ENTR-04}: cobros, cierres y cambios sin registro; restricción de supervisión de la entrega 1\\
+RF-20 & El sistema debe registrar en una bitácora consultable cada cambio de pedido y cada cobro o cierre, con usuario, fecha y hora. & Un cambio de pedido y un cierre generan un asiento cada uno con usuario y hora; un usuario sin permiso no puede borrar asientos. & \texttt{ENTR-04} (p.~5): si la caja no cuadra, no se sabe dónde estuvo el error; restricción de supervisión de la entrega 1\\
 \hline
 RF-21 & El sistema debe generar un respaldo de la información operativa con frecuencia configurable y permitir restaurarlo, informando la fecha del último respaldo exitoso. & Tras un respaldo y una alteración de prueba, la restauración devuelve el valor respaldado y la fecha informada coincide. & Alcance de la entrega 1: respaldo de la información operativa\\
 \hline
 RF-22 & El sistema debe permitir registrar pedidos y cobros cuando se pierda la conexión, guardarlos en el equipo y sincronizarlos cuando la conexión se recupere, sin duplicar registros. & Se registra un pedido sin conexión, se recupera la conexión y el pedido llega una sola vez, con el mismo identificador. & Riesgo R5 y restricción tecnológica de la entrega 1: conectividad del local\\
 \hline
-RF-23 & El sistema debe permitir actualizar el estado de un pedido de sala entre tomado, en preparación, listo, servido y cobrado, conservando la hora y el usuario de cada cambio. & Un pedido recorre los cinco estados y cada cambio queda con hora y usuario; el estado anterior no se borra. & \texttt{ENTR-01}, \texttt{ENTR-02} y \texttt{ENTR-04}: seguimiento del pedido\\
+RF-23 & El sistema debe permitir actualizar el estado de un pedido de sala entre tomado, en preparación, listo, servido y cobrado, conservando la hora y el usuario de cada cambio. & Un pedido recorre los cinco estados y cada cambio queda con hora y usuario; el estado anterior no se borra. & Decisión del equipo, pendiente de validar con \texttt{AD-01}. Apoyo parcial: \texttt{ENTR-04} (p.~4) menciona etapas de un pedido al hablar de otras herramientas\\
 \hline
-RF-24 & El sistema debe actualizar la comanda de cocina cuando se modifica un pedido ya enviado, conservando la versión anterior. & Tras modificar un pedido enviado, cocina ve la versión nueva y el historial conserva la anterior con motivo, usuario y hora. & \texttt{ENTR-01}: comanda en papel; \texttt{ENTR-04}: cambios sin registro\\
+RF-24 & El sistema debe actualizar la comanda de cocina cuando se modifica un pedido ya enviado, conservando la versión anterior. & Tras modificar un pedido enviado, cocina ve la versión nueva y el historial conserva la anterior con motivo, usuario y hora. & \texttt{ENTR-04} (p.~3): cuando hay un cambio, el mesero va a cocina a comunicarlo\\
 \hline
-RF-25 & El sistema debe registrar en la bitácora cada ajuste de inventario, con usuario, fecha y hora. & Un ajuste de inventario genera un asiento con usuario y hora; un usuario sin permiso no puede borrarlo. & \texttt{ENTR-01}: inventario; \texttt{ENTR-04}: cambios sin registro\\
+RF-25 & El sistema debe registrar en la bitácora cada ajuste de inventario, con usuario, fecha y hora. & Un ajuste de inventario genera un asiento con usuario y hora; un usuario sin permiso no puede borrarlo. & Decisión del equipo, pendiente de validar con \texttt{AD-01}: ninguna entrevista pide auditar los ajustes de inventario\\
 \hline
 RF-26 & El sistema debe registrar en la bitácora cada decisión sobre una sugerencia de reposición (aceptar, ajustar o rechazar), con usuario, fecha y hora. & Una decisión sobre una sugerencia genera un asiento con la sugerencia, la decisión, el usuario y la hora. & Alcance de la entrega 1: supervisión humana, pendiente de validar con \texttt{AD-01}\\
 \hline

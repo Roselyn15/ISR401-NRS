@@ -111,19 +111,19 @@ La tabla~\ref{tab:completitud} dice qué áreas quedan cubiertas y con qué soli
 \thdr{Área} & \thdr{Requisitos} & \thdr{Fuente} & \thdr{Estado}\\
 \hline
 \endhead
-Pedidos de sala & RF-01 a RF-04, RF-23, RF-24 & \texttt{ENTR-01}, \texttt{ENTR-02}, \texttt{ENTR-04} & Cubierta. Falta observación del turno.\\
+Pedidos de sala & RF-01 a RF-04, RF-23, RF-24 & \texttt{ENTR-01}, \texttt{ENTR-02}, \texttt{ENTR-04}; decisión del equipo (RF-23) & Cubierta. Falta observación del turno.\\
 \hline
-Domicilio & RF-05, RF-06, RF-22 & \texttt{ENTR-01} & Cubierta con una sola fuente. Falta \texttt{DEL-01}.\\
+Domicilio & RF-05, RF-06, RF-22 & \texttt{ENTR-01}, \texttt{ENTR-04} & Cubierta con dos fuentes. Falta \texttt{DEL-01}.\\
 \hline
 Reservas y solicitudes & RF-07, RF-08 & \texttt{ENTR-02}, \texttt{ENTR-04} & Cubierta. Falta confirmar reglas de asignación de mesa.\\
 \hline
-Caja y ventas & RF-09 a RF-11 & \texttt{ENTR-04} & Cubierta con una sola fuente.\\
+Caja y ventas & RF-09 a RF-11 & \texttt{ENTR-04}; \texttt{ENTR-01} solo para el cierre & Cubierta. Los pagos y reportes dependen de una sola fuente.\\
 \hline
-Inventario y compras & RF-12 a RF-16 & \texttt{ENTR-01}, \texttt{ENTR-02} & Cubierta con conflicto C-1 resuelto provisionalmente.\\
+Inventario y compras & RF-12 a RF-16 & \texttt{ENTR-01}, \texttt{ENTR-02}, \texttt{ENTR-04} & Cubierta con conflicto C-1 resuelto provisionalmente.\\
 \hline
 Módulo de IA & RF-17, RF-18, RF-26 & Alcance de la entrega 1 & Formulada, sin validación de la organización.\\
 \hline
-Usuarios y auditoría & RF-19, RF-20, RF-25 & Alcance, \texttt{ENTR-01} y \texttt{ENTR-04} & Cubierta. Falta validación con \texttt{AD-01}.\\
+Usuarios y auditoría & RF-19, RF-20, RF-25 & Alcance, \texttt{ENTR-04} y decisión del equipo (RF-25) & Cubierta. Falta validación con \texttt{AD-01}.\\
 \hline
 Respaldo & RF-21 & Alcance de la entrega 1 & Formulada, sin validación de la organización.\\
 \hline
@@ -136,7 +136,9 @@ Facturación electrónica & — & Fuera de alcance & Excluida a propósito.\\
 \end{longtable}
 }
 
-\paragraph{Qué falta y por qué no lo inventamos.} De los 26 requisitos, 20 salen de las tres entrevistas y 6 del alcance o de los riesgos de la entrega~1. El desbalance es real: caja y domicilio dependen de una sola persona cada uno, e inventario, de dos. Además no se entrevistó a \texttt{GO-01}, \texttt{COC-01}, \texttt{MES-01}, \texttt{INV-01}, \texttt{DEL-01}, \texttt{CLI-01} ni \texttt{PRO-01}, y la observación del turno no se ejecutó. Eso deja tres huecos concretos: las reglas de asignación de mesa en horas pico, el tiempo real de registro de un pedido y la frecuencia de conteo que prefiere quien maneja el inventario. Los requisitos relacionados quedaron redactados para no cerrar esas decisiones por cuenta nuestra.
+\paragraph{Qué falta y por qué no lo inventamos.} De los 26 requisitos, 18 tienen fuente directa en las tres entrevistas, 6 salen del alcance o de los riesgos de la entrega~1 y 2 (RF-23 y RF-25) son decisiones del equipo. El desbalance es real: \texttt{ENTR-04} respalda 14 de esos 18 requisitos y es la única entrevista detrás de nueve. \texttt{ENTR-02} habla como ayudante de cocina, así que cubre a \texttt{COC-01} solo en parte. Además no se entrevistó a \texttt{GO-01}, \texttt{MES-01}, \texttt{INV-01}, \texttt{DEL-01}, \texttt{CLI-01} ni \texttt{PRO-01}, y la observación del turno no se ejecutó. Eso deja tres huecos concretos: las reglas de asignación de mesa en horas pico, el tiempo real de registro de un pedido y la frecuencia de conteo que prefiere quien maneja el inventario. Los requisitos relacionados quedaron redactados para no cerrar esas decisiones por cuenta nuestra.
+
+\paragraph{Diferencias entre entrevistas que falta aclarar.} Las entrevistas no describen el local de la misma forma. \texttt{ENTR-01} dice que trabajan tres personas (p.~3); \texttt{ENTR-04} menciona meseros, caja, cocinero, jefe de cocina y administrador. \texttt{ENTR-01} y \texttt{ENTR-02} hablan de efectivo y transferencia (p.~2 de ambas); \texttt{ENTR-04} agrega tarjeta (p.~2). Para \texttt{ENTR-01} dividir cuentas no da problemas (p.~2) y para \texttt{ENTR-04} es lento (p.~2). No sabemos cuál descripción es la vigente y no elegimos una por nuestra cuenta: es una pregunta para \texttt{AD-01} y afecta sobre todo a RF-09 y RF-19. Mientras tanto, los actores se leen como roles, porque una misma persona puede cumplir varios.
 
 \paragraph{Requisitos que se parecen y no son iguales.} RF-13 (alerta por mínimo) y RF-17 (sugerencia de reposición) se confunden fácil: la primera avisa que algo se acabó; la segunda propone cuánto comprar y por qué. RF-12 (movimientos) y RF-14 (conteo y conciliación) también se solapan: la primera registra el día a día; la segunda cierra la diferencia contra el conteo físico. Los separamos porque tienen pruebas distintas y porque mezclarlos habría producido un requisito imposible de verificar.
 
