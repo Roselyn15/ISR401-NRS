@@ -1,4 +1,4 @@
-# Repositorio ISR401-NRS — TA-PFC-E1
+# Repositorio ISR401-NRS — Proyecto Fin de Curso
 
 Proyecto Fin de Curso: **Sistema de Gestión para Restaurante con Módulo de
 Inteligencia Artificial**, organización cliente: Restaurante El Balcón
@@ -9,6 +9,27 @@ Corresponde al Paralelo B; la sigla `NRS` identifica al equipo por las iniciales
 de los apellidos Naranjo, Robinson y Sánchez.
 
 **URL del repositorio:** https://github.com/Roselyn15/ISR401-NRS
+
+## Entregas
+
+| Entrega | Carpeta | Documento | Instrucciones |
+|---|---|---|---|
+| Entrega 1 (TA-PFC-E1) | `PFC/E1/` | `PFC/E1/main.pdf` | En este archivo |
+| Entrega 2 (TA-PFC-02) | `TA-PFC-02/` | `TA-PFC-02/main.pdf` | `TA-PFC-02/README.md` |
+
+La entrega 2 contiene la elicitación con evidencias, 26 requisitos funcionales,
+el análisis de conflictos y dependencias, la priorización MoSCoW y los casos de
+uso. Para compilarla, desde la carpeta `TA-PFC-02`:
+
+```bash
+pdflatex -interaction=nonstopmode main.tex
+biber main
+pdflatex -interaction=nonstopmode main.tex
+pdflatex -interaction=nonstopmode main.tex
+```
+
+El resto de este archivo describe la entrega 1, salvo los integrantes y las
+normas del repositorio, que valen para las dos.
 
 ## Integrantes y roles
 
@@ -124,7 +145,7 @@ repositorio.
 
 ## Normas del repositorio
 
-- Compilar siempre el árbol fusionado de `PFC/E1/`, nunca las carpetas de reparto
+- Compilar siempre el árbol fusionado de cada entrega (`PFC/E1/` o `TA-PFC-02/`), nunca las carpetas de reparto
   de commits por integrante.
 - Si se inserta una figura, el nombre y la extensión en `\includegraphics{}`
   deben coincidir exactamente con el archivo real subido.
