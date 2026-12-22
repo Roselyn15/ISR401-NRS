@@ -1,7 +1,7 @@
 \section{Correcciones aplicadas a la entrega 1}
 \label{sec:correcciones}
 
-Revisamos la entrega~1 contra sus propias evidencias y contra el historial del repositorio. No todas las correcciones vienen de la retroalimentación del docente: varias salieron de nuestra revisión de los archivos, y las separamos para no atribuir al docente observaciones que fueron nuestras. La tabla~\ref{tab:correcciones} conserva el registro con el commit que respalda cada cambio en el repositorio de la entrega~1. Ese repositorio no se modifica en esta entrega.
+Revisamos la entrega~1 contra sus propias evidencias y contra el historial del repositorio. No todas las correcciones vienen de la retroalimentación del docente: varias salieron de nuestra revisión de los archivos. La tabla todavía no marca cuáles responden a una observación del docente; queda pendiente y lo decimos para no atribuirle observaciones que fueron nuestras. La tabla~\ref{tab:correcciones} conserva el registro con el commit que respalda cada cambio en el repositorio de la entrega~1. Ese repositorio no se modifica en esta entrega.
 
 {\footnotesize
 \begin{longtable}{|p{1.1cm}|p{4.2cm}|p{5.2cm}|p{2.5cm}|p{1.9cm}|}
@@ -33,6 +33,50 @@ C-09 & El plan de elicitación y los instrumentos estaban en el repositorio pero
 \hline
 \caption{Registro de correcciones de la entrega 1 que se arrastran a esta entrega.}
 \label{tab:correcciones}
+\end{longtable}
+}
+
+\subsection{Correcciones hechas durante esta entrega}
+La tabla~\ref{tab:correcciones_e2} resume lo que cambiamos en el borrador de la entrega~2 después de revisarlo contra la guía. Ninguna fila viene del docente. El detalle y el estado de cada una están en \path{TA-PFC-02/CORRECCIONES.md}.
+
+{\footnotesize
+\begin{longtable}{|p{1.1cm}|p{5.4cm}|p{6.2cm}|p{2.6cm}|}
+\hline
+\thdr{ID} & \thdr{Hallazgo} & \thdr{Corrección aplicada} & \thdr{Commit}\\
+\hline
+\endfirsthead
+\hline
+\thdr{ID} & \thdr{Hallazgo} & \thdr{Corrección aplicada} & \thdr{Commit}\\
+\hline
+\endhead
+C-10 & RF-25 mezclaba la auditoría de inventario con la de decisiones de IA. & Se separó en RF-25 y RF-26. & \texttt{cda4225}\\
+\hline
+C-11 & La IA aparecía como actor y faltaba el caso de modificar un pedido enviado. & Se retiró como actor y se creó CU-04. & \texttt{c39e02e}\\
+\hline
+C-12 & CU-05 cerraba el pedido antes de cobrar y CU-07 no admitía pago mixto. & Se corrigieron ambos flujos. & \texttt{c39e02e}\\
+\hline
+C-13 & MoSCoW no tenía columnas separadas de valor y riesgo. & Se añadieron las dos columnas. & \texttt{c39e02e}\\
+\hline
+C-14 & La tabla y la figura de dependencias no coincidían. & Se igualaron y la figura se dividió en tres áreas. & \texttt{cda4225}, \texttt{314e641}\\
+\hline
+C-15 & Los actores de CU-05 y CU-15 cambiaban entre texto, tabla y diagrama. & Se igualaron. & \texttt{c39e02e}, \texttt{314e641}\\
+\hline
+C-16 & Había afirmaciones sin respaldo en las fuentes. & Se reformularon o retiraron las identificadas. Corrección parcial. & \texttt{cda4225}\\
+\hline
+C-17 & La matriz de trazabilidad no coincidía con los casos de uso. & Se alinearon cinco requisitos. & \texttt{cda4225}, \texttt{a6fb9df}\\
+\hline
+C-18 & Faltaban referencias para UML y MoSCoW. & Se agregaron y se citan las dos. & \texttt{c39e02e}, \texttt{185f9d8}\\
+\hline
+C-19 & No había glosario. & Se agregó la sección Glosario. & \texttt{c6dd855}\\
+\hline
+C-20 & CU-14 dejaba la compra en manos de inventario, contra C-6. & Se añadió la aprobación de \texttt{AD-01} en el caso, la tabla de actores y la figura~\ref{fig:casos_uso}. & \texttt{2981036}\\
+\hline
+C-21 & Las prioridades de RF-18, RF-21 y RF-22 no estaban bien justificadas. & Se corrigió el riesgo y se explicó cada caso. & \texttt{3d2b4fc}\\
+\hline
+C-22 & Había funciones supuestas sin requisito. & Se declararon pendientes de preguntar a \texttt{AD-01}. & \texttt{8752974}\\
+\hline
+\caption{Correcciones aplicadas durante la entrega 2.}
+\label{tab:correcciones_e2}
 \end{longtable}
 }
 

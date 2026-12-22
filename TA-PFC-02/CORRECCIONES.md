@@ -20,21 +20,28 @@ Este archivo conserva, fuera del PDF, el registro de correcciones que pide la gu
 
 Estas salieron de nuestra revisión interna del borrador contra la guía-rúbrica, con asistencia de una herramienta de IA (ver la declaración en el documento). **No provienen de observaciones del docente.**
 
+La columna «Commit» indica dónde se ve el texto ya corregido en este repositorio. Antes citaba identificadores que no existen aquí (de C-10 a C-17) o decía «este día» (C-18 y C-19).
+
 | ID | Hallazgo | Corrección | Commit | Estado |
 |---|---|---|---|---|
-| C-10 | RF-25 mezclaba auditoría de inventario y de decisiones de IA | Se separó en RF-25 (inventario) y RF-26 (decisiones sobre sugerencias) | `00f93a0`, `7d19fe8` | Cerrada |
-| C-11 | El módulo de IA aparecía como actor externo; faltaba el caso de modificar un pedido enviado | Se retiró como actor y se creó CU-04 | `00f93a0` | Cerrada |
-| C-12 | CU-05 cerraba el pedido antes de cobrar; CU-07 no admitía pago mixto | Se corrigieron ambos flujos | `00f93a0` | Cerrada |
-| C-13 | MoSCoW sin columnas separadas de valor y riesgo | Se añadieron ambas columnas | `00f93a0` | Cerrada |
-| C-14 | La tabla y la figura de dependencias no coincidían | Se igualaron y la figura se dividió en tres áreas | `7d19fe8` | Cerrada |
-| C-15 | Actores de CU-05 y CU-15 distintos entre texto, tabla y diagrama | Se igualaron | `7d19fe8` | Cerrada |
-| C-16 | Afirmaciones sin respaldo en las fuentes | Se reformularon o retiraron las identificadas | `7d19fe8` | Parcial: falta comprobar el resto (ver `evidencias/COMPROBACION_FUENTES.md`) |
-| C-17 | La matriz de trazabilidad no coincidía con los casos de uso | Se alinearon cinco requisitos | `7d4b6bb` | Cerrada |
-| C-18 | Faltaban referencias para UML y MoSCoW | Se agregaron y se citaron | (este día) | Cerrada |
-| C-19 | No había glosario | Se agregó la sección Glosario | (este día) | Cerrada |
+| C-10 | RF-25 mezclaba auditoría de inventario y de decisiones de IA | Se separó en RF-25 (inventario) y RF-26 (decisiones sobre sugerencias) | `cda4225` | Cerrada |
+| C-11 | El módulo de IA aparecía como actor externo; faltaba el caso de modificar un pedido enviado | Se retiró como actor y se creó CU-04 | `c39e02e` | Cerrada |
+| C-12 | CU-05 cerraba el pedido antes de cobrar; CU-07 no admitía pago mixto | Se corrigieron ambos flujos | `c39e02e` | Cerrada |
+| C-13 | MoSCoW sin columnas separadas de valor y riesgo | Se añadieron ambas columnas | `c39e02e` | Cerrada |
+| C-14 | La tabla y la figura de dependencias no coincidían | Se igualaron y la figura se dividió en tres áreas | `cda4225` (tabla), `314e641` (figura) | Cerrada |
+| C-15 | Actores de CU-05 y CU-15 distintos entre texto, tabla y diagrama | Se igualaron | `c39e02e` (texto y tabla), `314e641` (diagrama) | Cerrada |
+| C-16 | Afirmaciones sin respaldo en las fuentes | Se reformularon o retiraron las identificadas | `cda4225` | Parcial: falta comprobar el resto (ver `evidencias/COMPROBACION_FUENTES.md`) |
+| C-17 | La matriz de trazabilidad no coincidía con los casos de uso | Se alinearon cinco requisitos | `cda4225`, `a6fb9df` | Cerrada |
+| C-18 | Faltaban referencias para UML y MoSCoW | Se agregaron las dos. La cita de MoSCoW se perdió al editar la sección 6 y se volvió a poner | `c39e02e`, `185f9d8` | Cerrada |
+| C-19 | No había glosario | Se agregó la sección Glosario | `c6dd855` | Cerrada |
+| C-20 | CU-14 dejaba la compra en manos de inventario, contra la resolución de C-6 | Se añadió la aprobación de `AD-01` en el caso, la tabla de actores y la figura 2 | `2981036` | Cerrada; falta validar con `AD-01` |
+| C-21 | Las prioridades de RF-18, RF-21 y RF-22 no estaban bien justificadas | Se corrigió el riesgo y se explicó cada caso | `3d2b4fc` | Cerrada |
+| C-22 | Había funciones supuestas en los casos de uso sin requisito | Se declararon pendientes, con lo que falta preguntar | `8752974` | Parcial: falta la respuesta de `AD-01` |
 
 ## C. Abierto
 
+- Identificar qué observaciones hizo el docente sobre la entrega 1 y qué corrección responde a cada una. La tabla A todavía no lo indica.
+- Añadir las correcciones que se suban después del commit `185f9d8`.
 - Comprobar cada fuente contra transcripciones y consentimientos.
 - Evidencias que el docente pueda abrir, sin publicar lo que no tiene permiso.
 - Validación con la administradora, observación de un turno y un segundo conflicto real.
