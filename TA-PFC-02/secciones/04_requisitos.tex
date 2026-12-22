@@ -1,7 +1,7 @@
 \section{Requisitos funcionales candidatos}
 \label{sec:requisitos}
 
-Formulamos 26 requisitos funcionales. Cada uno tiene un solo comportamiento verificable, un identificador estable y una fuente identificable. Aplicamos los criterios de ISO/IEC/IEEE 29148:2018 para redactarlos: necesario, sin ambigüedad, verificable y singular \cite{iso29148}. La columna «Criterio de verificación» dice cómo se comprueba el requisito en una prueba, no cómo se implementa; la columna «Fuente» remite a la entrevista o al acuerdo de alcance del que sale.
+Formulamos 26 requisitos funcionales. Cada uno tiene un identificador estable, una fuente identificable y una función principal que se puede probar; los que reúnen dos pasos ligados se explican al final de esta sección. Aplicamos los criterios de ISO/IEC/IEEE 29148:2018 para redactarlos: necesario, sin ambigüedad, verificable y singular \cite{iso29148}. La columna «Criterio de verificación» dice cómo se comprueba el requisito en una prueba, no cómo se implementa; la columna «Fuente» remite a la entrevista o al acuerdo de alcance del que sale.
 
 {\footnotesize
 \begin{longtable}{|p{1.1cm}|p{6.7cm}|p{4.2cm}|p{3.1cm}|}
@@ -72,6 +72,12 @@ RF-26 & El sistema debe registrar en la bitácora cada decisión sobre una suger
 
 \subsection{Observaciones sobre la formulación}
 Los requisitos que salen de una entrevista usan el verbo «debe» y describen comportamiento observable, no pantallas ni tecnología. Los que provienen del alcance de la entrega~1 quedan marcados como pendientes de validación porque ningún participante los pidió con esas palabras: son decisiones de proyecto que todavía no confirmó \texttt{AD-01}. Esa distinción importa para la nota de completitud de la sección~\ref{sec:analisis}: un requisito bien redactado no es lo mismo que un requisito acordado.
+
+Tres requisitos necesitan una aclaración para no leerse como funciones mezcladas o repetidas:
+\begin{itemize}[leftmargin=18pt,itemsep=2pt]
+    \item \textbf{RF-21} reúne respaldar y restaurar. Los dejamos juntos porque se prueban en una sola secuencia: un respaldo que no se puede restaurar no protege nada.
+    \item \textbf{RF-04 y RF-24} mencionan los dos la versión anterior. RF-04 cubre el cambio en el pedido: pide el motivo y guarda la versión anterior con usuario y hora. RF-24 cubre lo que ve cocina: la comanda muestra la versión nueva. El historial es uno solo, lo crea RF-04 y RF-24 no lo duplica.
+\end{itemize}
 
 Los requisitos RF-23 a RF-26 separan funciones que antes venían mezcladas en RF-01, RF-04 y RF-20: registrar el pedido no es lo mismo que cambiar su estado, modificar ítems no es lo mismo que actualizar la comanda, y auditar cobros, ajustes de inventario y decisiones sobre sugerencias son funciones distintas. Cada uno tiene su propia prueba.
 
