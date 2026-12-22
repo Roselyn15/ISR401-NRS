@@ -26,7 +26,7 @@ COC-01 & Cocina & CU-02, CU-03, CU-04\\
 \hline
 CAJ-01 & Cajero & CU-05, CU-07, CU-08, CU-15\\
 \hline
-AD-01 & Administrador o propietario & CU-08, CU-10, CU-13\\
+AD-01 & Administrador o propietario & CU-08, CU-10, CU-13, CU-14\\
 \hline
 INV-01 & Encargado de inventario & CU-11, CU-12, CU-13, CU-14\\
 \hline
@@ -299,42 +299,47 @@ Evidencia & \texttt{ENTR-04} (cierre de caja de aproximadamente una hora o más;
 \hline
 \multicolumn{2}{|l|}{\cellcolor{uteqgreen}\textcolor{white}{\textbf{CU-14 --- Reponer inventario con sugerencia automatizada}}}\\
 \hline
-Actores & INV-01 (principal).\\
+Actores & INV-01 (principal); AD-01 (aprueba, ajusta o rechaza la compra).\\
 \hline
-Objetivo & Decidir la reposición de un insumo con una sugerencia explicada y con la decisión final en manos del encargado.\\
+Objetivo & Decidir la reposición de un insumo con una sugerencia explicada: el encargado de inventario la revisa y la administración decide la compra.\\
 \hline
-Precondiciones & Insumos con mínimo definido; movimientos de inventario registrados; recetario cargado al menos para los platos que usan el insumo; usuario con rol de inventario.\\
+Precondiciones & Insumos con mínimo definido; movimientos de inventario registrados; recetario cargado al menos para los platos que usan el insumo; usuario con rol de inventario; usuario administrador con permiso para aprobar compras (RF-19).\\
 \hline
-Postcondiciones & Compra y entrada registradas; alerta actualizada; decisión de aceptar, ajustar o rechazar la sugerencia guardada en la bitácora.\\
+Postcondiciones & Si AD-01 aprueba: compra y entrada registradas y alerta actualizada. Si no aprueba: ninguna compra generada. La revisión del encargado y, si la solicitud llegó a AD-01, su decisión quedan en la bitácora.\\
 \hline
 Flujo principal &
 \begin{enumerate}[leftmargin=14pt,itemsep=0pt,topsep=1pt]
     \item El sistema detecta que un insumo llegó al mínimo y emite la alerta (RF-13).
     \item El encargado abre la alerta y ve existencia, consumo del periodo y mínimo configurado.
     \item El sistema calcula una propuesta de reposición y muestra la existencia, el consumo y el mínimo en que se basa (RF-17).
-    \item El encargado revisa la propuesta y la acepta, la ajusta o la rechaza.
-    \item Si la acepta, el sistema prepara la solicitud de compra con el proveedor y el último precio registrado (RF-15).
+    \item El encargado revisa la propuesta y la acepta, la ajusta o la rechaza; aceptarla todavía no genera la compra.
+    \item Si la acepta o la ajusta, el sistema prepara la solicitud con el proveedor y el último precio registrado (RF-15) y la envía a AD-01.
+    \item AD-01 revisa la solicitud y la aprueba; solo entonces el sistema registra la compra (RF-15, RF-19).
     \item Al recibir el pedido, el encargado registra la entrada y el sistema actualiza la existencia (RF-12).
     \item El encargado concilia contra el conteo físico y el sistema guarda la diferencia (RF-14).
-    \item El sistema registra en la bitácora quién decidió, qué sugerencia recibió y qué hizo (RF-26); el ajuste que surja de la conciliación se registra aparte (RF-25).
+    \item El sistema registra en la bitácora qué sugerencia se mostró, qué hizo el encargado y qué decidió AD-01 (RF-26); el ajuste que surja de la conciliación se registra aparte (RF-25).
 \end{enumerate}\\
 \hline
 Flujos alternativos &
 \begin{description}[leftmargin=14pt,itemsep=1pt,topsep=1pt]
     \item[A1] El encargado rechaza la sugerencia: escribe el motivo y el sistema no genera compra; la sugerencia no se repite hasta el siguiente ciclo.
     \item[A2] El proveedor cambia el precio: el encargado registra el nuevo precio; la comparación y las siguientes sugerencias usan ese dato.
-    \item[A3] El cálculo de la sugerencia no está disponible: el sistema muestra el consumo y la existencia sin propuesta y el encargado decide.
+    \item[A3] El cálculo de la sugerencia no está disponible: el sistema muestra el consumo y la existencia sin propuesta; el encargado escribe la cantidad y la solicitud sigue a AD-01.
+    \item[A4] AD-01 ajusta la cantidad o el proveedor: el sistema registra la compra con los datos ajustados y conserva la solicitud original.
+    \item[A5] AD-01 rechaza la solicitud: escribe el motivo, no se genera compra y el encargado ve el resultado.
+    \item[A6] AD-01 no responde: la solicitud queda \emph{pendiente de aprobación}, no se genera compra y la alerta sigue activa.
 \end{description}\\
 \hline
 Excepciones &
 \begin{description}[leftmargin=14pt,itemsep=1pt,topsep=1pt]
     \item[E1] El insumo no tiene receta asociada: el sistema avisa que la sugerencia se basa solo en el consumo registrado y no en el consumo teórico.
     \item[E2] Se intenta registrar una entrada sin compra asociada: el sistema pide el motivo y lo guarda como ajuste.
+    \item[E3] Un usuario sin permiso de administración intenta aprobar la compra: el sistema lo impide y registra el intento (RF-19).
 \end{description}\\
 \hline
-Requisitos & RF-12, RF-13, RF-14, RF-15, RF-16, RF-17, RF-25, RF-26.\\
+Requisitos & RF-12, RF-13, RF-14, RF-15, RF-16, RF-17, RF-19, RF-25, RF-26.\\
 \hline
-Evidencia & \texttt{ENTR-01} y \texttt{ENTR-02} (control de inventario y reposición), más el alcance del módulo de IA de la entrega~1.\\
+Evidencia & \texttt{ENTR-01} y \texttt{ENTR-02} (control de inventario y reposición), más el alcance del módulo de IA de la entrega~1. La aprobación de AD-01 aplica la resolución del conflicto C-6 (tabla~\ref{tab:conflictos}) y está pendiente de validar con AD-01.\\
 \hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-14.}
