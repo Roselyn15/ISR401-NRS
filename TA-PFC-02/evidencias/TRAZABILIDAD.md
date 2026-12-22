@@ -91,7 +91,7 @@ archivos que respaldan la misma entrevista.
 
 ## 4. Cómo verificar
 
-1. Abrir `evidencias/MANIFIESTO.md` y ubicar el ID de la evidencia.
+1. Abrir `PFC/E1/evidencias/MANIFIESTO.md` (desde la raíz del repositorio) y ubicar el ID de la evidencia.
 2. Calcular la huella del archivo privado con `Get-FileHash -Algorithm SHA256`
    y compararla con la registrada.
 3. Buscar el requisito en `TA-PFC-02/main.pdf` (sección de requisitos y sección

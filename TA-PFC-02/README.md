@@ -28,5 +28,6 @@ El PDF generado es `main.pdf`. Se necesita una distribución TeX completa (TeX L
 
 ## Notas
 
-- Las evidencias originales (audio, video, consentimientos firmados) no se publican en este repositorio por los consentimientos; se entregan al docente por el medio que indique.
+- Las evidencias originales (audio, video, transcripciones y consentimientos firmados) están en una carpeta privada del equipo. No se publican aquí porque muestran datos personales; se comparten con el docente por el medio que indique.
+- El manifiesto con nombre de archivo, fecha, duración y huella SHA-256 de cada evidencia está en `PFC/E1/evidencias/MANIFIESTO.md`.
 - No subir archivos auxiliares de LaTeX (`.aux`, `.log`, `.bbl`, `.bcf`, `.blg`, `.out`, `.run.xml`, `.toc`).
