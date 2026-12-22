@@ -30,6 +30,36 @@ DEL-01 & RF-05, RF-06 & \texttt{ENTR-01} y \texttt{ENTR-04} describen el domicil
 
 Dos roles (AD-01 y DEL-01) no tienen voz propia y otros dos (MES-01 e INV-01) están descritos solo por otras personas. No lo escondemos: es la razón por la que las metas de la sección anterior y las reglas de permisos de RF-19 se marcan como pendientes de validación.
 
+\subsection{Funciones supuestas que todavía no tienen requisito}
+Al revisar los casos de uso encontramos funciones que damos por hechas y que ningún requisito pide. La tabla~\ref{tab:sin_requisito} las declara pendientes. No las convertimos en requisitos porque falta preguntar a la administración (\texttt{AD-01}) cómo se hacen hoy; escribirlas sin esa respuesta sería inventar la regla.
+
+{\footnotesize
+\begin{longtable}{|p{3.0cm}|p{4.6cm}|p{7.5cm}|}
+\hline
+\thdr{Función} & \thdr{Dónde se supone} & \thdr{Qué falta preguntar a AD-01}\\
+\hline
+\endfirsthead
+\hline
+\thdr{Función} & \thdr{Dónde se supone} & \thdr{Qué falta preguntar a AD-01}\\
+\hline
+\endhead
+Mantener la carta y sus precios & CU-01, precondición «carta con precios vigentes»; RF-01 guarda el precio de cada ítem & Quién cambia un precio y si el cambio afecta a los pedidos ya abiertos.\\
+\hline
+Abrir la caja y el turno & CU-01, «turno abierto»; CU-07 y CU-08, «caja abierta» & Quién abre, con qué monto inicial y si puede haber más de un turno al día. Sin el monto inicial, la diferencia de RF-10 puede salir mal.\\
+\hline
+Asignar el repartidor & CU-05, paso 5 y excepción E1; RF-06 menciona al «repartidor asignado» & Quién asigna, cuántos repartidores hay y si un pedido se puede reasignar.\\
+\hline
+Marcar un ítem como no disponible & CU-01, flujo alternativo A2 & Quién lo marca, hasta cuándo dura y si se relaciona con la existencia de RF-12.\\
+\hline
+Dividir la cuenta entre personas & Ningún caso de uso; \texttt{ENTR-04} (p.~2) dice que dividir cuentas es lento. RF-09 cubre varios medios de pago, no varias personas & Si se divide por ítems o en partes iguales y con qué frecuencia lo piden.\\
+\hline
+\caption{Funciones sin requisito, pendientes de elicitar.}
+\label{tab:sin_requisito}
+\end{longtable}
+}
+
+Las cuatro primeras son condiciones de casos de uso del núcleo, así que deben resolverse antes de construir el primer corte. Cuando tengan respuesta, se agregarán como requisitos con su fuente, criterio y prioridad.
+
 \subsection{Requisitos no funcionales mínimos}
 El enunciado de la entrega pide requisitos funcionales, así que los no funcionales son un mínimo, no un catálogo. Los clasificamos con las características de ISO/IEC 25010 \cite{iso25010}. Cada uno se mide con un número o con una prueba sí/no. Los umbrales son metas que propone el equipo, salvo donde la columna «Origen» cita una entrevista o una norma.
 
