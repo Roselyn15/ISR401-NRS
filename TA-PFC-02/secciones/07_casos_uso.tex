@@ -163,14 +163,14 @@ Flujo principal &
     \item Cocina prepara y marca el pedido como listo.
     \item El mesero asigna un repartidor disponible; el sistema cambia el estado a \emph{en reparto} (RF-06).
     \item El repartidor consulta el pedido y sus datos, entrega y confirma la entrega.
-    \item El cobro se registra en caja, en efectivo, por transferencia confirmada o con pago mixto (CU-07).
-    \item Solo con el cobro registrado, el sistema marca el pedido como \emph{entregado} y lo cierra; deja el asiento en la bitácora (RF-20).
+    \item CAJ-01 registra el cobro en caja, en efectivo, por transferencia confirmada o con pago mixto (CU-07). Puede hacerlo desde que el pedido está \emph{listo} o cuando ya va \emph{en reparto}; el cobro no cambia el estado de entrega.
+    \item Solo con la entrega confirmada y el cobro registrado, el sistema marca el pedido como \emph{entregado} y lo cierra; deja el asiento en la bitácora (RF-20).
 \end{enumerate}\\
 \hline
 Flujos alternativos &
 \begin{description}[leftmargin=14pt,itemsep=1pt,topsep=1pt]
     \item[A1] La dirección está fuera de la zona de reparto: el sistema lo advierte y el mesero rechaza el pedido o lo reprograma, dejando el motivo registrado.
-    \item[A2] El cliente no contesta al repartidor: el pedido pasa a \emph{no entregado} (RF-06), se registra el intento en la bitácora (RF-20) y el repartidor devuelve el pedido; el cobro queda pendiente de decisión del administrador.
+    \item[A2] El cliente no contesta al repartidor: el pedido pasa a \emph{no entregado} (RF-06), se registra el intento en la bitácora (RF-20) y el repartidor devuelve el pedido; el cobro, registrado o no, queda pendiente de decisión del administrador.
     \item[A3] La llamada se corta durante el registro: el sistema conserva un borrador y permite retomarlo sin volver a pedir los datos.
 \end{description}\\
 \hline
@@ -182,7 +182,7 @@ Excepciones &
 \hline
 Requisitos & RF-02, RF-05, RF-06, RF-09, RF-19, RF-20, RF-22. Los estados del domicilio son los de RF-06; RF-23 trata solo los de sala.\\
 \hline
-Evidencia & \texttt{ENTR-01}, p.~2 (domicilio por WhatsApp o llamada, repartido en moto); \texttt{ENTR-04}, p.~2 (el pedido se anota en una hoja) y p.~4 (propone que el repartidor vea en el sistema qué pedidos debe enviar). Los nombres de los estados son una decisión del equipo.\\
+Evidencia & \texttt{ENTR-01}, p.~2 (domicilio por WhatsApp o llamada, repartido en moto); \texttt{ENTR-04}, p.~2 (el pedido se anota en una hoja) y p.~4 (propone que el repartidor vea en el sistema qué pedidos debe enviar). Los nombres de los estados y el momento del cobro son una decisión del equipo, pendiente de validar con AD-01.\\
 \hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-05.}
@@ -202,19 +202,19 @@ Actores & CAJ-01.\\
 \hline
 Objetivo & Registrar el pago con uno o varios medios, calcular el cambio y dejar la venta lista para el cierre.\\
 \hline
-Precondiciones & Usuario autenticado con rol de caja; caja abierta; pedido listo, servido o entregado y no cobrado.\\
+Precondiciones & Usuario autenticado con rol de caja; caja abierta; pedido no cobrado que esté servido, si es de sala, o listo o en reparto, si es a domicilio.\\
 \hline
-Postcondiciones & Venta registrada con desglose por medio de pago; pedido en estado \emph{cobrado}; asiento en la bitácora del cobro con usuario y hora.\\
+Postcondiciones & Venta registrada con desglose por medio de pago. El pedido de sala pasa al estado \emph{cobrado} (RF-23); el de domicilio queda con el cobro registrado y conserva su estado de entrega (RF-06). Asiento en la bitácora del cobro con usuario y hora.\\
 \hline
 Flujo principal &
 \begin{enumerate}[leftmargin=14pt,itemsep=0pt,topsep=1pt]
-    \item El cajero consulta el pedido por mesa o identificador.
+    \item El cajero consulta el pedido por mesa, si es de sala, o por identificador.
     \item El sistema muestra el total y los ítems.
     \item El cajero elige uno o varios medios de pago: efectivo, transferencia o tarjeta (RF-09).
     \item Por cada medio ingresa el monto; si hay efectivo, registra lo recibido y el sistema calcula el cambio.
     \item El sistema verifica que la suma de los medios cubra el total y muestra el desglose.
     \item El cajero confirma el pago.
-    \item El sistema registra la venta con desglose, marca el pedido como cobrado, actualiza los totales del turno y asienta el cobro en la bitácora (RF-20).
+    \item El sistema registra la venta con desglose, deja el pedido como cobrado (en domicilio, sin cambiar el estado de entrega), actualiza los totales del turno y asienta el cobro en la bitácora (RF-20).
 \end{enumerate}\\
 \hline
 Flujos alternativos &
@@ -232,9 +232,9 @@ Excepciones &
     \item[E4] Un usuario sin rol de caja intenta cobrar: el sistema lo impide y deja asentado el intento con usuario y hora (RF-19).
 \end{description}\\
 \hline
-Requisitos & RF-09, RF-19, RF-20, RF-22.\\
+Requisitos & RF-06, RF-09, RF-19, RF-20, RF-22, RF-23.\\
 \hline
-Evidencia & \texttt{ENTR-04} (efectivo, transferencia y tarjeta; cobro en horas pico como la tarea más difícil para caja).\\
+Evidencia & \texttt{ENTR-04} (efectivo, transferencia y tarjeta; cobro en horas pico como la tarea más difícil para caja). En domicilio, \texttt{ENTR-04}, p.~2 (el mesero pasa el monto a caja para cobrar) y \texttt{ENTR-01}, p.~2 (hay problemas al cobrar cuando el cliente no tiene cambio). Ninguna dice en qué momento se registra el cobro: es una decisión del equipo, pendiente de validar con AD-01.\\
 \hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-07.}

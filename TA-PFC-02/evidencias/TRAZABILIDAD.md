@@ -50,7 +50,7 @@ ningún requisito porque sus datos no se usan. Lo mismo pasa con `EV-05`,
 | RF-03 | `ENTR-02`, `ENTR-04` | EV-04/11/15/19, EV-06/13/17/21 | CU-01 | Must |
 | RF-04 | `ENTR-04` | EV-06/13/17/21 | CU-01, CU-04 | Must |
 | RF-05 | `ENTR-01`, `ENTR-04` | EV-03/10/14/18, EV-06/13/17/21 | CU-05 | Should |
-| RF-06 | `ENTR-04` | EV-06/13/17/21 | CU-05, CU-15 | Should |
+| RF-06 | `ENTR-04` | EV-06/13/17/21 | CU-05, CU-07, CU-15 | Should |
 | RF-07 | `ENTR-02` | EV-04/11/15/19 | CU-09 | Could |
 | RF-08 | `ENTR-04` | EV-06/13/17/21 | CU-09 | Should |
 | RF-09 | `ENTR-04` | EV-06/13/17/21 | CU-05, CU-07, CU-08 | Must |
@@ -67,7 +67,7 @@ ningún requisito porque sus datos no se usan. Lo mismo pasa con `EV-05`,
 | RF-20 | `ENTR-04` y alcance de la entrega 1 | EV-06/13/17/21 | CU-04, CU-05, CU-07, CU-08 | Must |
 | RF-21 | Alcance de la entrega 1 | — (decisión de alcance) | — | Could |
 | RF-22 | Riesgo R5 y restricción tecnológica de la entrega 1 | — (riesgo, no entrevista) | CU-01, CU-04, CU-05, CU-07, CU-08 | Should |
-| RF-23 | Decisión del equipo; apoyo parcial de `ENTR-04` (p. 4) | — (EV-06 solo como apoyo) | CU-01 | Must |
+| RF-23 | Decisión del equipo; apoyo parcial de `ENTR-04` (p. 4) | — (EV-06 solo como apoyo) | CU-01, CU-07 | Must |
 | RF-24 | `ENTR-04` | EV-06/13/17/21 | CU-04 | Must |
 | RF-25 | Decisión del equipo | — (sin entrevista) | CU-14 | Should |
 | RF-26 | Alcance de la entrega 1 | — (decisión de alcance) | CU-14 | Could |
