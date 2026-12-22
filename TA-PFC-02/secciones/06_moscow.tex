@@ -1,7 +1,7 @@
 \section{Priorización MoSCoW}
 \label{sec:moscow}
 
-Priorizamos los 26 requisitos con MoSCoW. La categoría no mide dificultad técnica: mide cuánto duele que falte en la primera versión operativa. Añadimos dos columnas, valor y riesgo, porque una categoría sin motivo no se puede discutir: el valor dice cuánto aporta a la operación y el riesgo, qué se pierde si se posterga. La escala es alta, media o baja. La tabla~\ref{tab:moscow} recoge la decisión, y después explico los criterios que usamos para no caer en «todo es Must».
+Priorizamos los 26 requisitos con MoSCoW. La categoría no mide dificultad técnica: mide cuánto duele que falte en la primera versión operativa. Añadimos dos columnas, valor y riesgo, porque una categoría sin motivo no se puede discutir: el valor dice cuánto aporta a la operación y el riesgo, qué se pierde si se posterga. La escala es alta, media o baja. La tabla~\ref{tab:moscow} recoge la decisión, y después explicamos los criterios que usamos para no caer en «todo es Must».
 
 {\footnotesize
 \begin{longtable}{|p{1.0cm}|p{1.65cm}|p{1.1cm}|p{1.1cm}|p{10.0cm}|}
@@ -51,7 +51,7 @@ RF-15 & \cellcolor{moscowshould}\textbf{Should} & Medio & Bajo & Comparar precio
 \hline
 RF-16 & \cellcolor{moscowshould}\textbf{Should} & Medio & Medio & Estandarizar recetas permite calcular consumo teórico; el efecto sobre reprocesos no se midió.\\
 \hline
-RF-22 & \cellcolor{moscowshould}\textbf{Should} & Alto & Alto & La conectividad del local es un riesgo declarado (R5). Sin modo local, una caída detiene el servicio.\\
+RF-22 & \cellcolor{moscowshould}\textbf{Should} & Alto & Medio & La conectividad del local es un riesgo declarado (R5). Si se posterga, una caída obliga a anotar en papel y capturar después, como prevé C-3: el servicio sigue, pero vuelve la transcripción.\\
 \hline
 RF-25 & \cellcolor{moscowshould}\textbf{Should} & Medio & Medio & Audita los ajustes de inventario. Se puede probar en cuanto existan RF-12 y RF-19.\\
 \hline
@@ -59,11 +59,11 @@ RF-07 & \cellcolor{moscowcould}\textbf{Could} & Medio & Bajo & Las reservas se a
 \hline
 RF-17 & \cellcolor{moscowcould}\textbf{Could} & Alto & Medio & Es el valor diferencial del módulo de IA, pero depende de inventario, recetas y precios confiables. Hacerlo antes sería decorar datos malos.\\
 \hline
-RF-21 & \cellcolor{moscowcould}\textbf{Could} & Medio & Bajo & El respaldo se puede cubrir al inicio con una copia manual. Automatizarlo es deseable, no crítico para el primer turno.\\
+RF-21 & \cellcolor{moscowcould}\textbf{Could} & Medio & Medio & Protege pedidos, cobros y cierres. Si se posterga, una falla del equipo puede borrar lo registrado desde la última copia. Se acepta en el primer corte solo si se hace una copia manual al cerrar cada turno.\\
 \hline
 RF-26 & \cellcolor{moscowcould}\textbf{Could} & Medio & Medio & Audita las decisiones sobre sugerencias; solo tiene sentido cuando exista RF-17.\\
 \hline
-RF-18 & \cellcolor{moscowwont}\textbf{Won't} & Bajo & Alto & No entra en esta iteración: depende del recetario y de validar con \texttt{AD-01} si la venta cruzada le interesa. Sin esa validación, distraer al mesero cuesta más que el beneficio.\\
+RF-18 & \cellcolor{moscowwont}\textbf{Won't} & Bajo & Bajo & Postergarlo no afecta ningún flujo del turno y ninguna entrevista lo pide. No entra en esta iteración: depende del recetario (RF-16) y de validar con \texttt{AD-01} si la venta cruzada le interesa.\\
 \hline
 \caption{Priorización MoSCoW con valor, riesgo y justificación.}
 \label{tab:moscow}
@@ -74,6 +74,13 @@ RF-18 & \cellcolor{moscowwont}\textbf{Won't} & Bajo & Alto & No entra en esta it
 El resultado es 11 \textbf{Must}, 10 \textbf{Should}, 4 \textbf{Could} y 1 \textbf{Won't}. Dejamos el Must acotado a propósito: once requisitos todavía se pueden construir y probar en un primer corte, pero un Must que no se termina arrastra al equipo a prometer lo que no alcanza. Los once Must forman el mínimo operativo: registrar el pedido (RF-01), llevarlo a cocina (RF-02), avisar cuando está listo (RF-03), registrar los cambios (RF-04), actualizar la comanda y el estado (RF-23, RF-24), cobrar (RF-09), cerrar caja (RF-10), mover inventario (RF-12), controlar quién entra (RF-19) y auditar cambios y cobros (RF-20).
 
 Los Should son mejoras que el local puede absorber con su práctica actual durante unas semanas: el domicilio sigue por WhatsApp, el resumen semanal se arma a mano y el inventario se cuenta en cuaderno. Postergarlos no rompe el servicio, aunque mantiene el trabajo manual que queremos reducir. RF-25 quedó en Should, no en Must, porque la auditoría de inventario puede empezar después de RF-12.
+
+\subsection{Las tres prioridades más discutibles}
+\begin{itemize}[leftmargin=18pt,itemsep=2pt]
+    \item \textbf{RF-22 (sin conexión) quedó en Should, no en Must.} Su valor es alto, pero existe una salida mientras no esté: la comanda en papel que ya se usa. No medimos cada cuánto se cae la conexión del local. Si \texttt{AD-01} confirma que pasa en horas de servicio con frecuencia, RF-22 debe subir a Must.
+    \item \textbf{RF-21 (respaldo) quedó en Could, con una condición.} Los datos de caja importan desde el primer día; lo que se posterga es automatizar la copia, no tenerla. Si nadie puede encargarse de la copia manual en cada cierre, RF-21 debe subir a Should.
+    \item \textbf{RF-18 (complementarios) quedó en Won't con riesgo bajo.} La columna mide lo que se pierde al postergar, y aquí no se pierde nada de la operación actual. El peligro está en hacerlo antes de tiempo: distraer al mesero en hora pico con sugerencias que nadie pidió.
+\end{itemize}
 
 \subsection{Por qué la IA no quedó en Must}
 El módulo de IA es la parte más llamativa del proyecto y la más fácil de vender mal. Si las existencias están mal capturadas, una sugerencia de reposición parece inteligente y es peligrosa. Por eso RF-17 quedó en Could y RF-18 en Won't: primero necesitamos datos confiables de inventario y ventas, y una validación con \texttt{AD-01} sobre qué decisiones acepta delegar. RF-26, que audita las decisiones sobre las sugerencias, quedó en Could, igual que RF-17. Esta es una decisión de riesgo, no de gusto: preferimos que la IA llegue tarde y con datos buenos a que llegue temprano y nadie confíe en ella.
