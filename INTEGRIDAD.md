@@ -78,6 +78,8 @@ que reescribir los hallazgos y la trazabilidad con ENTR-01, ENTR-02 y ENTR-04;
 si luego se repite ENTR-03, se agrega. La ficha de alcance ya no dice «cuatro
 entrevistas»: dice tres verificadas y una por repetir.
 
+> **Nota añadida el 2026-12-22 (Robinson Espinoza Jeanpierre).** ENTR-03 queda anulada. La entrevista se realizó dos veces y, por error, quedó registrada la transcripción que no correspondía (la que no debía usarse). Por eso ENTR-03 no se utilizó en los hallazgos, requisitos ni trazabilidad de este trabajo. No se repetirá ni se incorporará. El texto anterior se conserva sin cambios.
+
 ## 5. Lo que sí queda en pie
 
 ENTR-01 (18/11), ENTR-02 (18/11 a las 23:18) y ENTR-04 (20/11) tienen video,

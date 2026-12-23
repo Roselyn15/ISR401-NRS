@@ -212,6 +212,8 @@ ENTR-03 queda fuera hasta repetirla. Se entrega en blanco, sin nombres
 ni datos de participantes, y se reproduce como `INS-ENT-01` en
 `instrumentos/guion_entrevista.tex`.
 
+> **Nota añadida el 2026-12-22 (Robinson Espinoza Jeanpierre).** ENTR-03 queda anulada. La entrevista se realizó dos veces y, por error, quedó registrada la transcripción que no correspondía (la que no debía usarse). Por eso ENTR-03 no se utilizó en los hallazgos, requisitos ni trazabilidad de este trabajo. No se repetirá ni se incorporará. El texto anterior se conserva sin cambios.
+
 No usé como evidencia los archivos `003.pdf`, `004.pdf` y `005.pdf`: son
 versiones de la guía con respuestas de ejemplo. Tampoco usé `ENTR-03 (2).pdf`,
 que es la versión simulada de `ENTR-03` (mesero, respuestas de ejemplo), ni
