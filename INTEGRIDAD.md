@@ -84,6 +84,12 @@ ENTR-01 (18/11), ENTR-02 (18/11 a las 23:18) y ENTR-04 (20/11) tienen video,
 audio, transcripción y consentimiento. La fecha manuscrita de los
 consentimientos no se lee y no afirmo que fueran anteriores a las sesiones.
 
+> **Nota añadida el 2026-12-22.** El texto anterior se conserva como se escribió.
+> Robinson Espinoza Jeanpierre volvió a abrir los formularios originales y leyó estas fechas
+> manuscritas: ENTR-01, 18/11/2026; ENTR-02, 19/11/2026; ENTR-04, 20/11/2026. No se
+> cambió ninguna fecha. La consecuencia para cada sesión está en la sección 3
+> del informe de la entrega 2 (`TA-PFC-02/secciones/03_ejecucion.tex`).
+
 Para comprobar que cada PDF no es anterior a su video, comparé la fecha interna
 de creación de cada PDF con el fin de la grabación. Los tiempos locales están
 en hora de Ecuador (UTC-5).

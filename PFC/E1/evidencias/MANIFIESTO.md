@@ -157,6 +157,12 @@ sin nombres personales. La fecha manuscrita no se lee bien en la copia digital,
 así que no afirmo que el consentimiento haya sido antes de la sesión; lo que sí
 hago es no publicar las fotos, porque traen cédulas y firmas.
 
+> **Nota añadida el 2026-12-22.** El texto anterior se conserva como se escribió.
+> Robinson Espinoza Jeanpierre volvió a abrir los formularios originales y leyó estas fechas
+> manuscritas: ENTR-01, 18/11/2026; ENTR-02, 19/11/2026; ENTR-04, 20/11/2026. No se
+> cambió ninguna fecha. La consecuencia para cada sesión está en la sección 3
+> del informe de la entrega 2 (`TA-PFC-02/secciones/03_ejecucion.tex`).
+
 | ID | Archivo | Sesión que ampara | SHA-256 |
 |---|---|---|---|
 | EV-14 | `2026-11-18_Administradora_ENTR-01_Consentimiento.jpeg` | 2026-11-18 | `6CE0B4FA73E1BA6788ACEC3742E76C695EB4687F6CFB7126D310102C7C96F92C` |
